@@ -130,8 +130,6 @@ mod tests {
 
     #[test]
     fn test_search_symbols() {
-        // Test "rarr" (should not match if not present, but let's test description match)
-        // Wait, "rarr" is not in the description I provided. Let's add it.
         let content = " →| rightwards arrow # rarr\n Δ| greek capital letter delta\n µ| micro sign";
         let symbols = Symbols::new(content);
 
