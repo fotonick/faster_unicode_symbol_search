@@ -40,13 +40,19 @@ pub fn bench_program(c: &mut Criterion) {
         .unwrap()
         .wait()
         .unwrap();
-    let mut command = Command::new("target/release/fuss");
 
     for input in ["rarr", "µ", "capital delta"].iter() {
         group.bench_with_input(
             BenchmarkId::new("target/release/fuss", input),
             input,
-            |b, input| b.iter(|| command.arg(black_box(input)).output().unwrap()),
+            |b, input| {
+                b.iter(|| {
+                    Command::new("target/release/fuss")
+                        .arg(black_box(input))
+                        .output()
+                        .unwrap()
+                })
+            },
         );
     }
 
@@ -57,19 +63,12 @@ pub fn bench_orig_uss(c: &mut Criterion) {
     let mut group = c.benchmark_group("python");
     group.sample_size(10);
 
-    let mut command = Command::new("python3");
-
     for input in ["rarr", "sigma", "µ"].iter() {
-        group.bench_with_input(BenchmarkId::new("unicode_symbols_search.py", input), input, |b, input| b.iter(|| command.arg("../unicode-symbols-search/unicode_symbols_search/unicode_symbols_search.py").arg(black_box(input)).output().unwrap()));
+        group.bench_with_input(BenchmarkId::new("unicode_symbols_search.py", input), input, |b, input| b.iter(|| Command::new("python3").arg("../unicode-symbols-search/unicode_symbols_search/unicode_symbols_search.py").arg(black_box(input)).output().unwrap()));
     }
 
     group.finish();
 }
 
-criterion_group!(
-    benches,
-    bench_search,
-    bench_program,
-    bench_orig_uss
-);
+criterion_group!(benches, bench_search, bench_program, bench_orig_uss);
 criterion_main!(benches);
