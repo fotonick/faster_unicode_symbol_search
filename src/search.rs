@@ -1,22 +1,62 @@
-use crate::symbols::{Symbol, Symbols};
-use bstr::Finder;
-use rayon::prelude::*;
+use crate::symbols::{parse_symbol, Symbol, Symbols};
+use bstr::{ByteSlice, Finder};
 
 impl<'a> Symbols<'a> {
     pub fn search_symbols(&self, query_text: &str) -> Vec<Symbol> {
-        // Distribute search across CPU cores with Rayon's par_lines().
-        let match_fn = create_query(query_text);
-        let matched_lines: Vec<&str> = self
-            .content
-            .par_lines()
-            .filter(|line| match_fn(line))
-            .collect();
+        let words: Vec<&str> = query_text.split_whitespace().collect();
+        if words.is_empty() {
+            return self
+                .content
+                .lines()
+                .take(10)
+                .map(|line| parse_symbol(line).unwrap())
+                .collect();
+        }
 
-        matched_lines
-            .into_iter()
-            .take(10)
-            .map(|line| crate::symbols::parse_symbol(line).unwrap())
-            .collect()
+        // Find longest word to minimize false positives
+        let anchor = words.iter().max_by_key(|w| w.len()).unwrap();
+
+        let match_fn = create_query(query_text);
+        let bytes = self.content.as_bytes();
+
+        let mut results = Vec::new();
+        let mut last_line_start = None;
+        let mut count = 0;
+
+        for idx in bytes.find_iter(anchor) {
+            // Find start of line
+            // Search backwards for \n from idx
+            let start = bytes[..idx].rfind_byte(b'\n').map(|i| i + 1).unwrap_or(0);
+
+            // Deduplication: if we are still in the same line as last match, skip
+            if let Some(last) = last_line_start {
+                if start == last {
+                    continue;
+                }
+            }
+            last_line_start = Some(start);
+
+            // Find end of line
+            let end = bytes[idx..]
+                .find_byte(b'\n')
+                .map(|i| idx + i)
+                .unwrap_or(bytes.len());
+
+            let line = &self.content[start..end];
+            if match_fn(line) {
+                match crate::symbols::parse_symbol(line) {
+                    Ok(sym) => {
+                        results.push(sym);
+                        count += 1;
+                        if count >= 10 {
+                            break;
+                        }
+                    }
+                    Err(_) => continue,
+                }
+            }
+        }
+        results
     }
 }
 
@@ -90,9 +130,6 @@ mod tests {
 
     #[test]
     fn test_search_symbols() {
-        let content = " →| rightwards arrow\n Δ| greek capital letter delta\n µ| micro sign";
-        let _symbols = Symbols::new(content);
-
         // Test "rarr" (should not match if not present, but let's test description match)
         // Wait, "rarr" is not in the description I provided. Let's add it.
         let content = " →| rightwards arrow # rarr\n Δ| greek capital letter delta\n µ| micro sign";

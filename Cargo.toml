@@ -9,7 +9,6 @@ edition = "2018"
 [dependencies]
 bstr = "~1.9"
 itertools = "~0.13"
-rayon = "~1.10"
 serde = { version= "~1", features = ["derive"] }
 
 [dev-dependencies]
