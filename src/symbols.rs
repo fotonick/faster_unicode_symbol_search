@@ -9,8 +9,16 @@ pub struct Symbol {
     pub hidden_description: String,
 }
 
-#[derive(Clone, Debug, Deserialize, Serialize)]
-pub struct Symbols(pub Vec<Symbol>);
+#[derive(Clone, Debug)]
+pub struct Symbols<'a> {
+    pub content: &'a str,
+}
+
+impl<'a> Symbols<'a> {
+    pub fn new(content: &'a str) -> Self {
+        Self { content }
+    }
+}
 
 #[derive(Debug)]
 pub enum SymbolError {}
@@ -27,24 +35,8 @@ impl fmt::Display for Symbol {
     }
 }
 
-impl fmt::Display for Symbols {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(f, "[")?;
-        for sym in self.0.iter().take(1) {
-            write!(f, "{}", sym)?;
-        }
-        for sym in self.0.iter().skip(1) {
-            write!(f, ",\n {}", sym)?;
-        }
-        write!(f, "]")
-    }
-}
-
-pub fn from_string(buffer: &str) -> Result<Vec<Symbol>, SymbolError> {
-    buffer.lines().map(|line| parse_symbol(&line)).collect()
-}
-
-fn parse_symbol(line: &str) -> Result<Symbol, SymbolError> {
+// Parsing logic moved/adapted to search or per-line parsing
+pub fn parse_symbol(line: &str) -> Result<Symbol, SymbolError> {
     let delim_pos = line
         .find("| ")
         .expect(&format!("Expected '| ' delimiter in line {}", line));

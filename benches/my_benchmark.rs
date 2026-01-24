@@ -4,27 +4,7 @@ use std::fs::File;
 use std::io::{BufReader, Read};
 use std::process::Command;
 
-use faster_unicode_symbol_search::symbols::{from_string, Symbols};
-
-pub fn bench_symbols(c: &mut Criterion) {
-    let mut group = c.benchmark_group("symbols");
-    group.sample_size(20);
-
-    let mut buffer = String::new();
-    let infile = File::open("src/symbols.txt").expect("Could not open file 'symbols.txt'");
-    let mut infile = BufReader::new(infile);
-    infile
-        .read_to_string(&mut buffer)
-        .expect("Couldn't read file into memory");
-
-    group.bench_with_input(
-        BenchmarkId::new("Symbols::from_string", "src/symbols.txt"),
-        &buffer,
-        |b, s| b.iter(|| from_string(black_box(s))),
-    );
-
-    group.finish();
-}
+use faster_unicode_symbol_search::symbols::Symbols;
 
 pub fn bench_search(c: &mut Criterion) {
     let mut group = c.benchmark_group("search");
@@ -36,8 +16,7 @@ pub fn bench_search(c: &mut Criterion) {
     infile
         .read_to_string(&mut buffer)
         .expect("Couldn't read file into memory");
-    let symbols_vec = from_string(&buffer).expect("couldn't parse symbols");
-    let symbols = Symbols(symbols_vec);
+    let symbols = Symbols::new(&buffer);
 
     for input in ["rarr", "µ", "capital delta"].iter() {
         group.bench_with_input(
@@ -90,7 +69,6 @@ pub fn bench_orig_uss(c: &mut Criterion) {
 criterion_group!(
     benches,
     bench_search,
-    bench_symbols,
     bench_program,
     bench_orig_uss
 );

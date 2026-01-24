@@ -6,9 +6,7 @@ use std::env;
 use std::io::{BufWriter, Write};
 use std::process::exit;
 
-use bincode;
-
-const PARSED_SYMBOLS_BYTES: &[u8] = include_bytes!(concat!(env!("OUT_DIR"), "/parsed_symbols.bin"));
+const SYMBOLS_TEXT: &str = include_str!("../symbols.txt");
 
 // Format for Alfred script filter display (Afred v3 JSON format)
 // Ref: https://www.alfredapp.com/help/workflows/inputs/script-filter/json/
@@ -30,8 +28,8 @@ fn main() {
         println!("Usage: {} [query]", env::args().nth(0).unwrap());
         exit(2);
     }
-    // let symbols = Symbols(SYMBOLS);
-    let symbols: Symbols = bincode::deserialize(&PARSED_SYMBOLS_BYTES).unwrap();
+
+    let symbols = Symbols::new(SYMBOLS_TEXT);
 
     // Do the work
     let results: Vec<_> = symbols.search_symbols(&query);
