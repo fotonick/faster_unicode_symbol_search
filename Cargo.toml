@@ -9,13 +9,11 @@ edition = "2018"
 [dependencies]
 bstr = "~1.9"
 itertools = "~0.13"
-serde = { version= "~1", features = ["derive"] }
 
 [dev-dependencies]
 criterion = "~0.5"
 
 [build-dependencies]
-serde = { version= "~1", features = ["derive"] }
 
 [[bin]]
 name = "fuss"
