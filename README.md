@@ -38,24 +38,22 @@ Examples
 Performance
 -----------
 
-On my late 2012 Mac Mini, I see that
+On my M4 Pro Mac Mini, I see that
 
 ```
 hyperfine --export-markdown fuss_performance.md --warmup 3 "fuss capital delta" "python3 unicode_symbols_search.py capital delta"
 ```
 produces:
 
-| Command | Mean [ms] | Min [ms] | Max [ms] | Relative |
+| Command | Mean [µs] | Min [µs] | Max [µs] | Relative |
 |:---|---:|---:|---:|---:|
-| `fuss capital delta` | 16.3 ± 1.0 | 14.8 | 21.1 | 1.00 |
-| `python3 unicode_symbols_search.py capital delta` | 126.5 ± 3.0 | 119.3 | 132.5 | 7.77 ± 0.52 |
-
-Profiling via ``cargo bench`` reveals that the actual search only takes ~2 ms. By commenting pieces of the main function out, I've determined that ~3 ms is overhead, and the remaining ~11 ms is in loading the pre-parsed symbols database embedded within the executable. Supposedly, [Cap'n Proto](https://github.com/capnproto/capnproto-rust) is faster than [bincode](https://github.com/servo/bincode) for such deserialization, but I didn't feel that it was worth going any further.
+| `fuss capital delta` | 821.8 ± 158.9 | 565.7 | 1756.4 | 1.00 |
+| `python3 unicode_symbols_search.py capital delta` | 27629.5 ± 308.4 | 26914.3 | 28589.9 | 33.62 ± 6.51 |
 
 Building from source
 --------------------
 
-Fuss is written in the Rust programming language. The rust toolchain can be installed via ``brew install rustup; rustup-init`` if you use Homebrew, or else from the [rustup website](https://rustup.rs/) directly. Then:
+Fuss is written in the Rust programming language. The Rust toolchain can be installed via ``brew install rustup`` if you use Homebrew, or else from the [rustup website](https://rustup.rs/) directly. Then:
 
 ```
 # one-time setup
