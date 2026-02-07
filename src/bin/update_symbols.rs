@@ -163,12 +163,8 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
                 if let Some(ch) = characters.chars().next() {
                     let symbol = ch.to_string();
                     if let Some(entry) = unicode_db.get_mut(&symbol) {
-                        let alias = ent
-                            .strip_prefix('&')
-                            .unwrap_or(&ent)
-                            .strip_suffix(';')
-                            .unwrap_or(&ent)
-                            .to_string();
+                        let trimmed = ent.strip_prefix('&').unwrap_or(ent);
+                        let alias = trimmed.strip_suffix(';').unwrap_or(trimmed).to_string();
                         if !entry.aliases.contains(&alias) {
                             entry.aliases.push(alias);
                         }
