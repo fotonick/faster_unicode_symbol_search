@@ -39,7 +39,7 @@ pub fn parse_symbol(line: &str) -> Result<Symbol, SymbolError> {
     let delim_pos = line
         .find("| ")
         .expect(&format!("Expected '| ' delimiter in line {}", line));
-    let symbol = &line[1..delim_pos];
+    let symbol = &line[0..delim_pos];
     let description = &line.get(delim_pos + 2..).expect(&format!(
         "Expected text after '| ' delimiter in line {}",
         line

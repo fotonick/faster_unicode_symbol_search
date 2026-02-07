@@ -81,7 +81,7 @@ fn create_words_query<'a>(query_text: &'a str) -> Box<dyn Fn(&str) -> bool + 'a 
             Some(p) => p,
             None => return false,
         };
-        let symbol_str = &line[1..delim_pos];
+        let symbol_str = &line[0..delim_pos];
         let description_part = &line[delim_pos + 2..];
 
         // symbol in query...
@@ -103,7 +103,7 @@ fn create_single_letter_query(
             Some(p) => p,
             None => return false,
         };
-        let symbol_str = &line[1..delim_pos];
+        let symbol_str = &line[0..delim_pos];
         let description_part = &line[delim_pos + 2..];
 
         let words_query = create_words_query(&query);
@@ -130,7 +130,7 @@ mod tests {
 
     #[test]
     fn test_search_symbols() {
-        let content = " →| rightwards arrow # rarr\n Δ| greek capital letter delta\n µ| micro sign";
+        let content = "→| rightwards arrow # rarr\nΔ| greek capital letter delta\nµ| micro sign";
         let symbols = Symbols::new(content);
 
         let results = symbols.search_symbols("rarr");
