@@ -6,14 +6,14 @@ Timings here are for whole `fuss` processes on an M4 Pro Mac Mini in December 20
 
 ## Data flow
 
-1. `examples/update_symbols.rs` downloads Unicode and HTML entity data and generates `src/symbols.txt`, which is checked in. Each line is `symbol| name| alias alias # keyword keyword`, where aliases and keywords are optional.
-2. `build.rs` computes an index of `symbols.txt`. Both are embedded in the executable.
+1. `examples/update_symbols.rs` downloads Unicode and HTML entity data and generates `src/symbols.txt`, which is checked in. `src/symbols.rs` documents and parses its format.
+2. `build.rs` computes an index of `symbols.txt`. `src/index.rs` has its format. Both are embedded in the executable.
 3. `src/search.rs` finds and ranks matches.
 4. `src/alfred.rs` renders them as JSON for Alfred, and `src/bin/main.rs` ties it all together.
 
 ## Search strategy
 
-**Skip lines that cannot match.** For each line, the index has a bit mask of the letters in it (`src/letter_mask.rs`). If a line lacks a letter of the query, we skip it without looking at its text. Lines with non-ASCII text are never skipped, because the matcher can match `e` to `é`. The index also has line lengths, which saves searching for newlines. Checking all 41,000 lines takes a small fraction of a millisecond, so nearly all the remaining time goes to lines that pass.
+**Skip lines that cannot match.** For each line, the index has a bit mask of the letters in it (`src/index.rs`). If a line lacks a letter of the query, we skip it without looking at its text. Lines with non-ASCII text are never skipped, because the matcher can match `e` to `é`. The index also has line lengths, which saves searching for newlines. Checking all 41,000 lines takes a small fraction of a millisecond, so nearly all the remaining time goes to lines that pass.
 
 **Score the rest with [nucleo-matcher](https://github.com/helix-editor/nucleo).** It provides fzf's style of scoring and query operators. We always ignore case, rather than using fzf's "smart case", because names are all lowercase and `Capital Delta` would find nothing.
 

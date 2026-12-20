@@ -1,4 +1,4 @@
 pub mod alfred;
-mod letter_mask;
+mod index;
 pub mod search;
 pub mod symbols;

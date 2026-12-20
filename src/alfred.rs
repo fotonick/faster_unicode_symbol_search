@@ -8,7 +8,7 @@ use serde_json::{json, Value};
 pub fn render(symbols: &[Symbol]) -> String {
     let items: Vec<Value> = symbols
         .iter()
-        .map(|s| json!({"arg": s.symbol, "title": s.symbol, "subtitle": s.description}))
+        .map(|s| json!({"arg": s.symbol, "title": s.symbol, "subtitle": s.text}))
         .collect();
     json!({ "items": items }).to_string()
 }
@@ -20,9 +20,8 @@ mod tests {
     #[test]
     fn renders_and_escapes() {
         let symbol = Symbol {
-            symbol: "\"".to_string(),
-            description: "quotation mark".to_string(),
-            hidden_description: String::new(),
+            symbol: "\"",
+            text: "quotation mark",
         };
         assert_eq!(
             render(&[symbol]),

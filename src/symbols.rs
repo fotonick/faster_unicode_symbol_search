@@ -1,53 +1,57 @@
-use std::fmt;
+//! The format of symbols.txt, which has one symbol per line, sorted by symbol:
+//!
+//! `symbol| name| alias alias # emoji`
+//!
+//! Aliases and the emoji marker are optional.
 
-// Use owned strings instead of references to original string for serializability
-#[derive(Clone, Debug)]
-pub struct Symbol {
-    pub symbol: String,
-    pub description: String,
-    pub hidden_description: String,
+/// A line of symbols.txt
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub struct Symbol<'a> {
+    pub symbol: &'a str,
+    /// Everything after the symbol, i.e. what to search
+    pub text: &'a str,
 }
 
-#[derive(Debug)]
-pub enum SymbolError {}
+impl<'a> Symbol<'a> {
+    pub fn parse(line: &'a str) -> Option<Self> {
+        let (symbol, text) = line.trim_end().split_once("| ")?;
+        Some(Self { symbol, text })
+    }
 
-impl fmt::Display for Symbol {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(
-            f,
-            "Symbol {{ symbol: &\"{}\", description: &\"{}\", hidden_description: &\"{}\" }}",
-            self.symbol.escape_debug(),
-            self.description.escape_debug(),
-            self.hidden_description.escape_debug()
-        )
+    pub fn name(&self) -> &'a str {
+        self.name_and_aliases().0
+    }
+
+    pub fn aliases(&self) -> &'a str {
+        self.name_and_aliases().1
+    }
+
+    fn name_and_aliases(&self) -> (&'a str, &'a str) {
+        let described = self.text.strip_suffix(" # emoji").unwrap_or(self.text);
+        described.split_once("| ").unwrap_or((described, ""))
     }
 }
 
-// Parsing logic moved/adapted to search or per-line parsing
-pub fn parse_symbol(line: &str) -> Result<Symbol, SymbolError> {
-    let delim_pos = line
-        .find("| ")
-        .expect(&format!("Expected '| ' delimiter in line {}", line));
-    let symbol = &line[0..delim_pos];
-    let description = &line.get(delim_pos + 2..).expect(&format!(
-        "Expected text after '| ' delimiter in line {}",
-        line
-    ));
-    let main_description;
-    let hidden_description;
-    if let Some(delim_pos) = description.find("# ") {
-        main_description = description[..delim_pos].trim();
-        hidden_description = description.get(delim_pos + 2..).expect(&format!(
-            "Expected text after '# ' delimiter in line {}",
-            line
-        ));
-    } else {
-        main_description = description.trim();
-        hidden_description = "";
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parses_lines() {
+        for (line, symbol, name, aliases) in [
+            ("ƍ| turned delta\n", "ƍ", "turned delta", ""),
+            ("→| arrow| rarr srarr", "→", "arrow", "rarr srarr"),
+            ("❤️| red heart| heart # emoji", "❤️", "red heart", "heart"),
+            // The symbol or name can contain our delimiters
+            ("|| vertical line| vert", "|", "vertical line", "vert"),
+            ("#️⃣| keycap: # # emoji", "#️⃣", "keycap: #", ""),
+        ] {
+            let parsed = Symbol::parse(line).unwrap();
+            assert_eq!(
+                (parsed.symbol, parsed.name(), parsed.aliases()),
+                (symbol, name, aliases)
+            );
+        }
+        assert_eq!(Symbol::parse("no delimiter"), None);
     }
-    Ok(Symbol {
-        symbol: symbol.to_string(),
-        description: main_description.to_string(),
-        hidden_description: hidden_description.to_string(),
-    })
 }
