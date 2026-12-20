@@ -9,7 +9,7 @@ use nucleo_matcher::{
     pattern::{CaseMatching, Normalization, Pattern},
     Config, Matcher, Utf32Str,
 };
-use std::{cmp::Reverse, convert::TryInto};
+use std::cmp::Reverse;
 
 const MAX_RESULTS: usize = 10;
 const MAX_CANDIDATES: usize = 4_000;

@@ -2,7 +2,7 @@
 //!
 //! It has one 6-byte little-endian record per line: u32 letter mask, u16 line length with newline.
 
-use std::{convert::TryFrom, env, fs, path::Path};
+use std::{env, fs, path::Path};
 
 include!("src/letter_mask.rs");
 

@@ -7,7 +7,7 @@ use std::process::exit;
 fn main() {
     let query = env::args().skip(1).collect::<Vec<_>>().join(" ");
     if query.is_empty() || query == "-h" || query == "--help" {
-        println!("Usage: {} [query]", env::args().nth(0).unwrap());
+        println!("Usage: {} [query]", env::args().next().unwrap());
         exit(2);
     }
 
