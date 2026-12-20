@@ -1,6 +1,6 @@
 # Architecture
 
-Alfred runs `fuss` anew for every character typed, so a search should finish well within one 60 Hz frame (16.7 ms), including starting the process. Within that budget, we value simplicity over speed.
+Alfred runs `fuss` anew for every character typed, so a search should finish within one 120 Hz frame (8.3 ms), including starting the process. Within that budget, we value simplicity over speed.
 
 Timings here are for whole `fuss` processes on an M4 Pro Mac Mini in December 2026, unless noted. An empty Rust program takes 1.2 ms. Most queries take 1.5–2.5 ms, `rarr` takes 4 ms because its letters are so common, and the slowest one we found (`a e i`) takes 5–6 ms.
 
@@ -19,7 +19,7 @@ Timings here are for whole `fuss` processes on an M4 Pro Mac Mini in December 20
 
 **Add bonuses.** fzf's scoring alone put `≂` first for `not equal` and `⊻` first for `x`. So we add points if the query is the symbol itself, an entire name or alias (`right arrow` is `RightArrow`), or contains whole words. Exact case is worth one point, just enough to tell `Delta` from `delta`. Ties go to the shortest name.
 
-**Only compute bonuses for the best 4,000 matches** (`MAX_CANDIDATES`). Bonuses are slow to compute, and broad queries match most lines. This is the one approximation: a match outside the best 4,000 cannot be rescued by its bonus. We compared limits using 511 queries, deliberately including many broad ones:
+**Only compute bonuses for the best 4,000 matches** (`MAX_CANDIDATES`). Bonuses are slow to compute, and broad queries match most lines, so without a limit the slowest ones would miss our 8.3 ms target. This is the one approximation: a match outside the best 4,000 cannot be rescued by its bonus. We compared limits using 511 queries, deliberately including many broad ones:
 
 | Limit | `a e i` | Queries with different results |
 |---:|---:|---:|
