@@ -1,7 +1,6 @@
 //! Precomputes an index of src/symbols.txt, so that a search can quickly skip most lines.
 //!
-//! It has one 16-byte little-endian record per line:
-//! u64 letter mask, u32 line start, u16 text offset within line, u16 line length
+//! It has one 6-byte little-endian record per line: u32 letter mask, u16 line length with newline.
 
 use std::{convert::TryFrom, env, fs, path::Path};
 
@@ -13,27 +12,20 @@ fn main() {
     println!("cargo:rerun-if-changed={}", SYMBOLS);
     println!("cargo:rerun-if-changed=src/letter_mask.rs");
 
-    let content = fs::read_to_string(SYMBOLS).unwrap();
     let mut index = Vec::new();
-    let mut start = 0;
-    for (i, raw_line) in content.split_inclusive('\n').enumerate() {
-        let line = raw_line.trim_end_matches('\n');
-        let text_offset = line
+    for line in fs::read_to_string(SYMBOLS).unwrap().split_inclusive('\n') {
+        let delimiter = line
             .find("| ")
-            .unwrap_or_else(|| panic!("{}:{}: expected '| ' delimiter", SYMBOLS, i + 1))
-            + 2;
-        let text = &line[text_offset..];
+            .unwrap_or_else(|| panic!("{}: expected '| ' delimiter in {:?}", SYMBOLS, line));
+        let text = &line[delimiter..];
         // The matcher can match "e" to "é", so never rule out lines with non-ASCII text.
         let mask = if text.is_ascii() {
-            letter_mask(text.as_bytes())
+            letter_mask(text)
         } else {
-            u64::MAX
+            u32::MAX
         };
         index.extend_from_slice(&mask.to_le_bytes());
-        index.extend_from_slice(&u32::try_from(start).unwrap().to_le_bytes());
-        index.extend_from_slice(&u16::try_from(text_offset).unwrap().to_le_bytes());
         index.extend_from_slice(&u16::try_from(line.len()).unwrap().to_le_bytes());
-        start += raw_line.len();
     }
 
     let out_dir = env::var("OUT_DIR").unwrap();

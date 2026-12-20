@@ -1,7 +1,6 @@
 #![forbid(unsafe_code)]
 
 use faster_unicode_symbol_search::{search::search_symbols, symbols::Symbol};
-use itertools::Itertools;
 use std::env;
 use std::io::{BufWriter, Write};
 use std::process::exit;
@@ -24,7 +23,7 @@ where
 }
 
 fn main() {
-    let query = env::args().skip(1).join(" ");
+    let query = env::args().skip(1).collect::<Vec<_>>().join(" ");
     if query.is_empty() || query == "-h" || query == "--help" {
         println!("Usage: {} [query]", env::args().nth(0).unwrap());
         exit(2);

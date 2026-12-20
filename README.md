@@ -80,7 +80,7 @@ License
 
 This software is released under the MIT license.
 
-The executable includes [nucleo-matcher](https://github.com/helix-editor/nucleo), which is licensed under the Mozilla Public License 2.0. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for details and where to get its source code.
+The executable includes [nucleo-matcher](https://github.com/helix-editor/nucleo), which is licensed under the Mozilla Public License 2.0. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for details, where to get its source code, and the licenses of other included software and data.
 
 Contribution
 ------------

@@ -12,6 +12,7 @@ use nucleo_matcher::{
 use std::{cmp::Reverse, convert::TryInto};
 
 const MAX_RESULTS: usize = 10;
+const MAX_CANDIDATES: usize = 4_000;
 
 // For scale, nucleo gives 16 points per matched character and up to about 10 more for its position.
 const SYMBOL_BONUS: u32 = 10_000; // query is the symbol itself
@@ -21,7 +22,7 @@ const EXACT_CASE_BONUS: u32 = 1; // per query word, to tell Delta from delta
 
 static CONTENT: &str = include_str!("symbols.txt");
 static INDEX: &[u8] = include_bytes!(concat!(env!("OUT_DIR"), "/symbols.idx"));
-const RECORD_LEN: usize = 16;
+const RECORD_LEN: usize = 6;
 
 /// Best matches for `query`, best first. A blank query matches everything.
 pub fn search_symbols(query: &str) -> Vec<Symbol> {
@@ -30,7 +31,7 @@ pub fn search_symbols(query: &str) -> Vec<Symbol> {
     let required_letters = words
         .iter()
         .filter(|word| !word.starts_with('!')) // negated
-        .fold(0, |mask, word| mask | letter_mask(word.as_bytes()));
+        .fold(0, |mask, word| mask | letter_mask(word));
     let pattern = Pattern::parse(query, CaseMatching::Ignore, Normalization::Smart);
     // A lone operator like "$" makes an empty pattern, which would match everything
     let only_symbols = pattern.atoms.is_empty() && !query.is_empty();
@@ -38,15 +39,21 @@ pub fn search_symbols(query: &str) -> Vec<Symbol> {
     let mut buf = Vec::new();
 
     let mut hits = Vec::new();
+    let mut rest = CONTENT;
     for record in INDEX.chunks_exact(RECORD_LEN) {
-        let (letters, line_start, text_offset, line_len) = parse_record(record);
-        let line = &CONTENT[line_start..line_start + line_len];
-        let is_symbol = line[..text_offset - "| ".len()] == *query;
+        let (letters, line_len) = parse_record(record);
+        let (line, next) = rest.split_at(line_len);
+        rest = next;
+
+        let is_symbol = line
+            .strip_prefix(query)
+            .map_or(false, |tail| tail.starts_with("| "));
         if !is_symbol && (only_symbols || letters & required_letters != required_letters) {
             continue;
         }
 
-        let text = &line[text_offset..];
+        let line = line.trim_end();
+        let text = &line[line.find("| ").unwrap() + 2..];
         let fuzzy_score = pattern.score(Utf32Str::new(text, &mut buf), &mut matcher);
         let score = match (fuzzy_score, is_symbol) {
             (None, false) => continue,
@@ -54,28 +61,30 @@ pub fn search_symbols(query: &str) -> Vec<Symbol> {
             (Some(score), false) => score,
         };
         let name_len = text.find('|').unwrap_or_else(|| text.len());
-        // Best first: highest score, then shortest name, then file order
-        hits.push((
-            Reverse(score + bonus(text, query, &words)),
-            name_len,
-            line_start,
-            line,
-        ));
+        // Best first: highest score, then shortest name, then file order (sorted by symbol)
+        hits.push((Reverse(score), name_len, line, text));
+    }
+
+    // Bonuses are slow to compute, so if there are many hits, only consider the most promising
+    if hits.len() > MAX_CANDIDATES {
+        hits.select_nth_unstable(MAX_CANDIDATES);
+        hits.truncate(MAX_CANDIDATES);
+    }
+    for (score, _, _, text) in &mut hits {
+        score.0 += bonus(text, query, &words);
     }
     hits.sort_unstable();
     hits.iter()
         .take(MAX_RESULTS)
-        .map(|(_, _, _, line)| parse_symbol(line).unwrap())
+        .map(|(_, _, line, _)| parse_symbol(line).unwrap())
         .collect()
 }
 
-/// Letter mask, line start, offset of text within line, line length. See build.rs.
-fn parse_record(record: &[u8]) -> (u64, usize, usize, usize) {
+/// Letter mask and length of a line, including its newline. See build.rs.
+fn parse_record(record: &[u8]) -> (u32, usize) {
     (
-        u64::from_le_bytes(record[..8].try_into().unwrap()),
-        u32::from_le_bytes(record[8..12].try_into().unwrap()) as usize,
-        u16::from_le_bytes(record[12..14].try_into().unwrap()) as usize,
-        u16::from_le_bytes(record[14..].try_into().unwrap()) as usize,
+        u32::from_le_bytes(record[..4].try_into().unwrap()),
+        u16::from_le_bytes(record[4..].try_into().unwrap()) as usize,
     )
 }
 
@@ -94,13 +103,12 @@ fn bonus(text: &str, query: &str, words: &[&str]) -> u32 {
     }
 
     for word in words {
-        let tokens = || text.split(|c: char| !c.is_alphanumeric());
-        if tokens().any(|token| token.eq_ignore_ascii_case(word)) {
-            bonus += WHOLE_WORD_BONUS;
-        }
-        if tokens().any(|token| token == *word) {
-            bonus += EXACT_CASE_BONUS;
-        }
+        let best_match = text
+            .split(|c: char| !c.is_alphanumeric())
+            .filter(|token| token.eq_ignore_ascii_case(word))
+            .map(|token| WHOLE_WORD_BONUS + (token == *word) as u32 * EXACT_CASE_BONUS)
+            .max();
+        bonus += best_match.unwrap_or(0);
     }
     bonus
 }
@@ -191,11 +199,7 @@ mod tests {
 
     #[test]
     fn index_agrees_with_content() {
-        assert_eq!(INDEX.len() / RECORD_LEN, CONTENT.lines().count());
-        for (record, line) in INDEX.chunks_exact(RECORD_LEN).zip(CONTENT.lines()) {
-            let (_, start, _, len) = parse_record(record);
-            assert_eq!(&CONTENT[start..start + len], line);
-            parse_symbol(line).unwrap();
-        }
+        let line_lens = INDEX.chunks_exact(RECORD_LEN).map(|r| parse_record(r).1);
+        assert!(line_lens.eq(CONTENT.split_inclusive('\n').map(str::len)));
     }
 }

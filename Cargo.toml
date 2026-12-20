@@ -7,7 +7,6 @@ edition = "2018"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-itertools = "~0.13"
 # Exact version because THIRD_PARTY_LICENSES.md links to its source, and scoring affects our ranking tests
 nucleo-matcher = "=0.3.1"
 reqwest = { version = "~0.11", features = ["blocking", "json"] }
@@ -30,3 +29,10 @@ path = "src/bin/update_symbols.rs"
 [[bench]]
 name = "my_benchmark"
 harness = false
+
+[profile.release]
+# Smaller and slightly faster executable
+strip = true
+lto = true
+codegen-units = 1
+panic = "abort"
