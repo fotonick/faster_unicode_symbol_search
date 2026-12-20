@@ -1,7 +1,7 @@
 //! Fuzzy symbol search: fzf-style scoring from `nucleo-matcher`, plus a few bonuses for this data.
 //!
 //! Scoring is the slow part, so skip lines that lack some letter of the query, using an index
-//! computed by build.rs.
+//! computed by build.rs. See ARCHITECTURE.md for the reasoning and discarded alternatives.
 
 use crate::letter_mask::letter_mask;
 use crate::symbols::{parse_symbol, Symbol};

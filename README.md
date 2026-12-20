@@ -52,6 +52,8 @@ produces:
 | `fuss capital delta` | 1.7 ± 0.1 | 1.6 | 2.5 | 1.00 |
 | `python3 unicode_symbols_search.py capital delta` | 27.4 ± 0.3 | 26.9 | 28.4 | 16.44 ± 0.68 |
 
+See [ARCHITECTURE.md](ARCHITECTURE.md) for how the search works and why.
+
 Building from source
 --------------------
 

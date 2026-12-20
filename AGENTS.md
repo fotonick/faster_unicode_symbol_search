@@ -1,5 +1,9 @@
 # Instructions for agents
 
+## Read ARCHITECTURE.md before changing search
+
+It explains the search strategy and lists techniques we already tried and discarded. Update it in the same change when you change the strategy, or when you evaluate something and decide against it. We strongly value simplicity, so a speedup must be noticeable to justify more code.
+
 ## Keep THIRD_PARTY_LICENSES.md up to date
 
 We ship it with the `fuss` executable to satisfy the licenses of the code and data in it. Update it in the same change whenever you:
