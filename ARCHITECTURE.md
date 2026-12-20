@@ -9,7 +9,7 @@ Timings here are for whole `fuss` processes on an M4 Pro Mac Mini in December 20
 1. `examples/update_symbols.rs` downloads Unicode and HTML entity data and generates `src/symbols.txt`, which is checked in. Each line is `symbol| name| alias alias # keyword keyword`, where aliases and keywords are optional.
 2. `build.rs` computes an index of `symbols.txt`. Both are embedded in the executable.
 3. `src/search.rs` finds and ranks matches.
-4. `src/bin/main.rs` prints them as JSON for Alfred.
+4. `src/alfred.rs` renders them as JSON for Alfred, and `src/bin/main.rs` ties it all together.
 
 ## Search strategy
 
