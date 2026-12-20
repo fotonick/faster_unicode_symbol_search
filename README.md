@@ -27,6 +27,8 @@ Usage
 
 When you invoke Alfred with your assigned hotkey, generally ⌥␣ (option-space), type ``fuss``, a space, then whatever you want to search for.
 
+Search is fuzzy, in the style of [fzf](https://github.com/junegunn/fzf): words can come in any order, capitalization is (mostly) ignored, and you can skip letters, e.g. ``grk delta``. The fzf operators work, too, e.g. ``capital delta !bold`` excludes bold symbols.
+
 Examples
 --------
 
@@ -45,10 +47,10 @@ hyperfine --export-markdown fuss_performance.md --warmup 3 "fuss capital delta" 
 ```
 produces:
 
-| Command | Mean [µs] | Min [µs] | Max [µs] | Relative |
+| Command | Mean [ms] | Min [ms] | Max [ms] | Relative |
 |:---|---:|---:|---:|---:|
-| `fuss capital delta` | 821.8 ± 158.9 | 565.7 | 1756.4 | 1.00 |
-| `python3 unicode_symbols_search.py capital delta` | 27629.5 ± 308.4 | 26914.3 | 28589.9 | 33.62 ± 6.51 |
+| `fuss capital delta` | 1.7 ± 0.1 | 1.6 | 2.5 | 1.00 |
+| `python3 unicode_symbols_search.py capital delta` | 27.4 ± 0.3 | 26.9 | 28.4 | 16.44 ± 0.68 |
 
 Building from source
 --------------------
@@ -77,6 +79,8 @@ License
 -------
 
 This software is released under the MIT license.
+
+The executable includes [nucleo-matcher](https://github.com/helix-editor/nucleo), which is licensed under the Mozilla Public License 2.0. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) for details and where to get its source code.
 
 Contribution
 ------------

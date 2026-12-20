@@ -1,147 +1,201 @@
-use crate::symbols::{parse_symbol, Symbol, Symbols};
-use bstr::{ByteSlice, Finder};
+//! Fuzzy symbol search: fzf-style scoring from `nucleo-matcher`, plus a few bonuses for this data.
+//!
+//! Scoring is the slow part, so skip lines that lack some letter of the query, using an index
+//! computed by build.rs.
 
-impl<'a> Symbols<'a> {
-    pub fn search_symbols(&self, query_text: &str) -> Vec<Symbol> {
-        let words: Vec<&str> = query_text.split_whitespace().collect();
-        if words.is_empty() {
-            return self
-                .content
-                .lines()
-                .take(10)
-                .map(|line| parse_symbol(line).unwrap())
-                .collect();
+use crate::letter_mask::letter_mask;
+use crate::symbols::{parse_symbol, Symbol};
+use nucleo_matcher::{
+    pattern::{CaseMatching, Normalization, Pattern},
+    Config, Matcher, Utf32Str,
+};
+use std::{cmp::Reverse, convert::TryInto};
+
+const MAX_RESULTS: usize = 10;
+
+// For scale, nucleo gives 16 points per matched character and up to about 10 more for its position.
+const SYMBOL_BONUS: u32 = 10_000; // query is the symbol itself
+const WHOLE_NAME_BONUS: u32 = 40; // query is the entire name or an entire alias
+const WHOLE_WORD_BONUS: u32 = 20; // per query word
+const EXACT_CASE_BONUS: u32 = 1; // per query word, to tell Delta from delta
+
+static CONTENT: &str = include_str!("symbols.txt");
+static INDEX: &[u8] = include_bytes!(concat!(env!("OUT_DIR"), "/symbols.idx"));
+const RECORD_LEN: usize = 16;
+
+/// Best matches for `query`, best first. A blank query matches everything.
+pub fn search_symbols(query: &str) -> Vec<Symbol> {
+    let query = query.trim();
+    let words: Vec<&str> = query.split_whitespace().collect();
+    let required_letters = words
+        .iter()
+        .filter(|word| !word.starts_with('!')) // negated
+        .fold(0, |mask, word| mask | letter_mask(word.as_bytes()));
+    let pattern = Pattern::parse(query, CaseMatching::Ignore, Normalization::Smart);
+    // A lone operator like "$" makes an empty pattern, which would match everything
+    let only_symbols = pattern.atoms.is_empty() && !query.is_empty();
+    let mut matcher = Matcher::new(Config::DEFAULT);
+    let mut buf = Vec::new();
+
+    let mut hits = Vec::new();
+    for record in INDEX.chunks_exact(RECORD_LEN) {
+        let (letters, line_start, text_offset, line_len) = parse_record(record);
+        let line = &CONTENT[line_start..line_start + line_len];
+        let is_symbol = line[..text_offset - "| ".len()] == *query;
+        if !is_symbol && (only_symbols || letters & required_letters != required_letters) {
+            continue;
         }
 
-        // Find longest word to minimize false positives
-        let anchor = words.iter().max_by_key(|w| w.len()).unwrap();
+        let text = &line[text_offset..];
+        let fuzzy_score = pattern.score(Utf32Str::new(text, &mut buf), &mut matcher);
+        let score = match (fuzzy_score, is_symbol) {
+            (None, false) => continue,
+            (score, true) => score.unwrap_or(0) + SYMBOL_BONUS,
+            (Some(score), false) => score,
+        };
+        let name_len = text.find('|').unwrap_or_else(|| text.len());
+        // Best first: highest score, then shortest name, then file order
+        hits.push((
+            Reverse(score + bonus(text, query, &words)),
+            name_len,
+            line_start,
+            line,
+        ));
+    }
+    hits.sort_unstable();
+    hits.iter()
+        .take(MAX_RESULTS)
+        .map(|(_, _, _, line)| parse_symbol(line).unwrap())
+        .collect()
+}
 
-        let match_fn = create_query(query_text);
-        let bytes = self.content.as_bytes();
+/// Letter mask, line start, offset of text within line, line length. See build.rs.
+fn parse_record(record: &[u8]) -> (u64, usize, usize, usize) {
+    (
+        u64::from_le_bytes(record[..8].try_into().unwrap()),
+        u32::from_le_bytes(record[8..12].try_into().unwrap()) as usize,
+        u16::from_le_bytes(record[12..14].try_into().unwrap()) as usize,
+        u16::from_le_bytes(record[14..].try_into().unwrap()) as usize,
+    )
+}
 
-        let mut results = Vec::new();
-        let mut last_line_start = None;
-        let mut count = 0;
+/// Extra points for matching whole words. `text` is like "name| alias alias # keyword keyword".
+fn bonus(text: &str, query: &str, words: &[&str]) -> u32 {
+    let mut bonus = 0;
 
-        for idx in bytes.find_iter(anchor) {
-            // Find start of line
-            // Search backwards for \n from idx
-            let start = bytes[..idx].rfind_byte(b'\n').map(|i| i + 1).unwrap_or(0);
+    let described = text.split(" # ").next().unwrap();
+    let mut parts = described.splitn(2, '|');
+    let name = parts.next().unwrap();
+    let mut aliases = parts.next().unwrap_or("").split_whitespace();
+    let joined = words.concat(); // because aliases are like "RightArrow"
+    if name.eq_ignore_ascii_case(query) || aliases.any(|alias| alias.eq_ignore_ascii_case(&joined))
+    {
+        bonus += WHOLE_NAME_BONUS;
+    }
 
-            // Deduplication: if we are still in the same line as last match, skip
-            if let Some(last) = last_line_start {
-                if start == last {
-                    continue;
-                }
-            }
-            last_line_start = Some(start);
-
-            // Find end of line
-            let end = bytes[idx..]
-                .find_byte(b'\n')
-                .map(|i| idx + i)
-                .unwrap_or(bytes.len());
-
-            let line = &self.content[start..end];
-            if match_fn(line) {
-                match crate::symbols::parse_symbol(line) {
-                    Ok(sym) => {
-                        results.push(sym);
-                        count += 1;
-                        if count >= 10 {
-                            break;
-                        }
-                    }
-                    Err(_) => continue,
-                }
-            }
+    for word in words {
+        let tokens = || text.split(|c: char| !c.is_alphanumeric());
+        if tokens().any(|token| token.eq_ignore_ascii_case(word)) {
+            bonus += WHOLE_WORD_BONUS;
         }
-        results
+        if tokens().any(|token| token == *word) {
+            bonus += EXACT_CASE_BONUS;
+        }
     }
-}
-
-//
-// The search heuristics below match the behavior of the inspirational
-// Github repo bevesce/unicode_symbols_search.
-//
-
-fn create_query<'a>(query_text: &'a str) -> Box<dyn Fn(&str) -> bool + 'a + Send + Sync> {
-    let letters: Vec<&str> = query_text.split(" ").filter(|w| w.len() == 1).collect();
-    if letters.len() == 1 {
-        create_single_letter_query(letters[0], query_text)
-    } else {
-        create_words_query(query_text)
-    }
-}
-
-fn create_words_query<'a>(query_text: &'a str) -> Box<dyn Fn(&str) -> bool + 'a + Send + Sync> {
-    let finders: Box<Vec<Finder>> = Box::new(query_text.split(" ").map(Finder::new).collect()); // Want to reuse these structs across many closure invocations.
-    let is_symbol_matching = move |line: &str| {
-        let delim_pos = match line.find("| ") {
-            Some(p) => p,
-            None => return false,
-        };
-        let symbol_str = &line[0..delim_pos];
-        let description_part = &line[delim_pos + 2..];
-
-        // symbol in query...
-        query_text.split(" ").any(|w| w == symbol_str) ||
-        // ... or all query words found somewhere in extended description
-        finders.iter().all(|f| f.find(description_part).is_some())
-    };
-    Box::new(is_symbol_matching)
-}
-
-fn create_single_letter_query(
-    letter: &str,
-    query_text: &str,
-) -> Box<dyn Fn(&str) -> bool + Send + Sync> {
-    let letter = letter.to_owned();
-    let query = query_text.to_owned();
-    let is_symbol_matching = move |line: &str| {
-        let delim_pos = match line.find("| ") {
-            Some(p) => p,
-            None => return false,
-        };
-        let symbol_str = &line[0..delim_pos];
-        let description_part = &line[delim_pos + 2..];
-
-        let words_query = create_words_query(&query);
-        let infix = format!(" {} ", letter);
-
-        let main_desc = match description_part.find("# ") {
-            Some(p) => &description_part[..p],
-            None => description_part,
-        };
-        let main_desc = main_desc.trim();
-
-        (symbol_str == letter
-            || main_desc.starts_with(&infix[1..])
-            || main_desc.ends_with(&infix[..infix.len() - 1])
-            || main_desc.contains(&infix))
-            && words_query(line)
-    };
-    Box::new(is_symbol_matching)
+    bonus
 }
 
 #[cfg(test)]
 mod tests {
-    use crate::symbols::Symbols;
+    use super::*;
+
+    fn symbols(query: &str) -> Vec<String> {
+        search_symbols(query)
+            .into_iter()
+            .map(|s| s.symbol)
+            .collect()
+    }
+
+    fn assert_first(query: &str, expected: &str) {
+        let found = symbols(query);
+        assert_eq!(
+            found.first().map(String::as_str),
+            Some(expected),
+            "{:?} found {:?}",
+            query,
+            found
+        );
+    }
 
     #[test]
-    fn test_search_symbols() {
-        let content = "→| rightwards arrow # rarr\nΔ| greek capital letter delta\nµ| micro sign";
-        let symbols = Symbols::new(content);
+    fn ranks_best_match_first() {
+        for (query, expected) in &[
+            ("rarr", "→"),
+            ("rArr", "⇒"),
+            ("capital delta", "Δ"),
+            ("Capital Delta", "Δ"),
+            ("almost equal", "≈"),
+            ("not equal", "≠"),
+            ("delta", "δ"),
+            ("Delta", "Δ"),
+            ("micro", "µ"),
+            ("lightning", "☇"),
+            ("heart red", "❤️"),
+            ("plusm", "±"),
+            ("check mark", "✓"),
+            ("x", "x"),
+        ] {
+            assert_first(query, expected);
+        }
+    }
 
-        let results = symbols.search_symbols("rarr");
-        assert_eq!(results.len(), 1);
-        assert_eq!(results[0].symbol, "→");
+    #[test]
+    fn right_arrow_is_near_top() {
+        assert!(symbols("right arrow")[..2].contains(&"→".to_string()));
+    }
 
-        let results = symbols.search_symbols("delta");
-        assert_eq!(results.len(), 1);
-        assert_eq!(results[0].symbol, "Δ");
+    #[test]
+    fn both_deltas_lead() {
+        assert_eq!(symbols("delta")[..2], ["δ", "Δ"]);
+    }
 
-        let results = symbols.search_symbols("nonexistent");
-        assert!(results.is_empty());
+    #[test]
+    fn matches_skipped_letters() {
+        assert_eq!(symbols("grk delta")[..2], ["δ", "Δ"]);
+    }
+
+    #[test]
+    fn finds_symbols_themselves() {
+        // Including the fuzzy matcher's operators
+        for symbol in &["→", "µ", "X", "\"", "|", "\\", "$", "^", "!", "'", "#"] {
+            assert_first(symbol, symbol);
+        }
+    }
+
+    #[test]
+    fn supports_operators() {
+        let found = search_symbols("!bold capital delta");
+        assert_eq!(found[0].symbol, "Δ");
+        assert!(found.iter().all(|s| !s.description.contains("bold")));
+    }
+
+    #[test]
+    fn no_match() {
+        assert!(symbols("zzqq").is_empty());
+    }
+
+    #[test]
+    fn blank_query_matches_everything() {
+        assert_eq!(symbols(" ").len(), MAX_RESULTS);
+    }
+
+    #[test]
+    fn index_agrees_with_content() {
+        assert_eq!(INDEX.len() / RECORD_LEN, CONTENT.lines().count());
+        for (record, line) in INDEX.chunks_exact(RECORD_LEN).zip(CONTENT.lines()) {
+            let (_, start, _, len) = parse_record(record);
+            assert_eq!(&CONTENT[start..start + len], line);
+            parse_symbol(line).unwrap();
+        }
     }
 }

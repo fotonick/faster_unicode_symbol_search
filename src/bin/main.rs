@@ -1,12 +1,10 @@
 #![forbid(unsafe_code)]
 
-use faster_unicode_symbol_search::symbols::{Symbol, Symbols};
+use faster_unicode_symbol_search::{search::search_symbols, symbols::Symbol};
 use itertools::Itertools;
 use std::env;
 use std::io::{BufWriter, Write};
 use std::process::exit;
-
-const SYMBOLS_TEXT: &str = include_str!("../symbols.txt");
 
 // Format for Alfred script filter display (Afred v3 JSON format)
 // Ref: https://www.alfredapp.com/help/workflows/inputs/script-filter/json/
@@ -14,10 +12,13 @@ fn write_symbol<W>(w: &mut W, sym: &Symbol)
 where
     W: Write,
 {
+    // Quotes and escapes as needed
+    let symbol = serde_json::to_string(&sym.symbol).unwrap();
+    let description = serde_json::to_string(&sym.description).unwrap();
     write!(
         w,
-        "{{\"arg\": \"{}\", \"subtitle\": \"{}\", \"title\": \"{}\"}}",
-        sym.symbol, sym.description, sym.symbol
+        "{{\"arg\": {}, \"subtitle\": {}, \"title\": {}}}",
+        symbol, description, symbol
     )
     .unwrap();
 }
@@ -29,10 +30,8 @@ fn main() {
         exit(2);
     }
 
-    let symbols = Symbols::new(SYMBOLS_TEXT);
-
     // Do the work
-    let results: Vec<_> = symbols.search_symbols(&query);
+    let results: Vec<_> = search_symbols(&query);
 
     // Print
     let stdout = std::io::stdout();

@@ -1,29 +1,17 @@
 use criterion::{black_box, criterion_group, criterion_main, BenchmarkId, Criterion};
 
-use std::fs::File;
-use std::io::{BufReader, Read};
 use std::process::Command;
 
-use faster_unicode_symbol_search::symbols::Symbols;
+use faster_unicode_symbol_search::search::search_symbols;
 
 pub fn bench_search(c: &mut Criterion) {
     let mut group = c.benchmark_group("search");
     group.sample_size(20);
 
-    let infile = File::open("src/symbols.txt").expect("Could not open file 'symbols.txt'");
-    let mut infile = BufReader::new(infile);
-    let mut buffer = String::new();
-    infile
-        .read_to_string(&mut buffer)
-        .expect("Couldn't read file into memory");
-    let symbols = Symbols::new(&buffer);
-
-    for input in ["rarr", "µ", "capital delta"].iter() {
-        group.bench_with_input(
-            BenchmarkId::new("Symbols::search_symbols", input),
-            input,
-            |b, s| b.iter(|| symbols.search_symbols(black_box(s))),
-        );
+    for input in ["rarr", "µ", "capital delta", "e a"].iter() {
+        group.bench_with_input(BenchmarkId::new("search_symbols", input), input, |b, s| {
+            b.iter(|| search_symbols(black_box(s)))
+        });
     }
 
     group.finish();

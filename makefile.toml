@@ -11,6 +11,7 @@ TEMP_DIR=$(mktemp -d)
 cp target/aarch64-apple-darwin/release/fuss "${TEMP_DIR}"
 cp doc/icon.png "${TEMP_DIR}"
 cp info.plist "${TEMP_DIR}"
+cp LICENSE.md THIRD_PARTY_LICENSES.md "${TEMP_DIR}"
 pushd "${TEMP_DIR}"
 zip "${CARGO_MAKE_WORKING_DIRECTORY}/Faster Unicode Symbol Search.alfredworkflow" *
 popd

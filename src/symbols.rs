@@ -8,17 +8,6 @@ pub struct Symbol {
     pub hidden_description: String,
 }
 
-#[derive(Clone, Debug)]
-pub struct Symbols<'a> {
-    pub content: &'a str,
-}
-
-impl<'a> Symbols<'a> {
-    pub fn new(content: &'a str) -> Self {
-        Self { content }
-    }
-}
-
 #[derive(Debug)]
 pub enum SymbolError {}
 
