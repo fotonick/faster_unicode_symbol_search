@@ -61,8 +61,7 @@ pub fn search_symbols(query: &str) -> Vec<Symbol<'static>> {
             (Some(score), false) => score,
         };
         // Best first: highest score, then shortest name, then file order (sorted by symbol)
-        let name_len = symbol.text.find('|').unwrap_or(symbol.text.len());
-        hits.push((Reverse(score), name_len, symbol));
+        hits.push((Reverse(score), symbol.name().len(), symbol));
     }
 
     // Bonuses are slow to compute, so if there are many hits, only consider the most promising
@@ -138,6 +137,7 @@ mod tests {
             ("plusm", "±"),
             ("check mark", "✓"),
             ("x", "x"),
+            ("cloud", "☁️"),
         ] {
             assert_first(query, expected);
         }
