@@ -1,6 +1,6 @@
 [package]
 name = "faster_unicode_symbol_search"
-version = "0.1.0"
+version = "0.2.0"
 authors = ["Nickolas Fotopoulos <nickolas.fotopoulos@gmail.com>"]
 edition = "2021"
 

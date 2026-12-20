@@ -1,19 +1,23 @@
 [tasks.build]
 command = "cargo"
-args = ["build", "--release", "--target", "aarch64-apple-darwin"]
+args = ["build", "--locked", "--release", "--target", "aarch64-apple-darwin"]
 
 [tasks.package]
 clear = true # clear original meaning of package command
 description = "Package up an Alfred workflow ready for installation"
 script = [
     '''
+set -e
+PACKAGE="${CARGO_MAKE_WORKING_DIRECTORY}/Faster Unicode Symbol Search.alfredworkflow"
 TEMP_DIR=$(mktemp -d)
 cp target/aarch64-apple-darwin/release/fuss "${TEMP_DIR}"
 cp doc/icon.png "${TEMP_DIR}"
 cp info.plist "${TEMP_DIR}"
+plutil -replace version -string "${CARGO_MAKE_CRATE_VERSION}" "${TEMP_DIR}/info.plist"
 cp LICENSE.md THIRD_PARTY_LICENSES.md "${TEMP_DIR}"
 pushd "${TEMP_DIR}"
-zip "${CARGO_MAKE_WORKING_DIRECTORY}/Faster Unicode Symbol Search.alfredworkflow" *
+rm -f "${PACKAGE}" # zip would add to it
+zip "${PACKAGE}" *
 popd
 rm -rf "${TEMP_DIR}"
 ''',

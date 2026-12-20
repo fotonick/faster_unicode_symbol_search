@@ -121,7 +121,7 @@
 	<key>variablesdontexport</key>
 	<array/>
 	<key>version</key>
-	<string>0.2.0</string>
+	<string>set by cargo make package</string>
 	<key>webaddress</key>
 	<string>https://github.com/fotonick/faster_unicode_symbol_search</string>
 </dict>

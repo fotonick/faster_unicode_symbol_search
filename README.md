@@ -70,12 +70,7 @@ cargo make package
 open "Faster Unicode Symbol Search.alfredworkflow"
 ```
 
-To bump the version number of the Alfred workflow, edit ``info.plist`` near the bottom:
-
-```
-    <key>version</key>
-    <string>0.1</string>
-```
+To bump the version number, edit ``version`` in ``Cargo.toml`` and run ``cargo check`` to update ``Cargo.lock``. Packaging copies it into the Alfred workflow.
 
 License
 -------
