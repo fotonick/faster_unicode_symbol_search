@@ -1182,6 +1182,7 @@ z| latin small letter z
 Ք| armenian capital letter keh
 Օ| armenian capital letter oh
 Ֆ| armenian capital letter feh
+՘| modifier letter armenian small eh
 ՙ| armenian modifier letter left half ring
 ՚| armenian apostrophe
 ՛| armenian emphasis mark
@@ -1232,6 +1233,8 @@ z| latin small letter z
 ֈ| armenian small letter yi with stroke
 ։| armenian full stop
 ֊| armenian hyphen
+֋| modifier letter armenian small ini
+֌| modifier letter armenian small yi
 ֍| right-facing armenian eternity sign
 ֎| left-facing armenian eternity sign
 ֏| armenian dram sign
@@ -6371,6 +6374,7 @@ z| latin small letter z
 ₌| subscript equals sign
 ₍| subscript left parenthesis
 ₎| subscript right parenthesis
+₏| modifier letter high and low vertical line
 ₐ| latin subscript small letter a
 ₑ| latin subscript small letter e
 ₒ| latin subscript small letter o
@@ -6384,6 +6388,9 @@ z| latin small letter z
 ₚ| latin subscript small letter p
 ₛ| latin subscript small letter s
 ₜ| latin subscript small letter t
+₝| latin subscript small letter w
+₞| latin subscript small letter y
+₟| latin subscript small letter z
 ₠| euro-currency sign
 ₡| colon sign
 ₢| cruzeiro sign
@@ -6418,6 +6425,9 @@ z| latin small letter z
 ₿| bitcoin sign
 ⃀| som sign
 ⃁| saudi riyal sign
+⃂| rufiyaa sign
+⃃| uae dirham sign
+⃄| omani rial sign
 ℀| account of
 ℁| addressed to the subject
 ℂ| double-struck capital c| Copf complexes
@@ -9749,6 +9759,10 @@ z| latin small letter z
 ⹛| bottom half left parenthesis
 ⹜| bottom half right parenthesis
 ⹝| oblique hyphen
+⹠| wiggly exclamation mark
+⹡| inverted wiggly exclamation mark
+⹢| left parenthesis with middle ring
+⹣| right parenthesis with middle ring
 ⺀| cjk radical repeat
 ⺁| cjk radical cliff
 ⺂| cjk radical second one
@@ -13109,6 +13123,8 @@ z| latin small letter z
 Ꟛ| latin capital letter lambda
 ꟛ| latin small letter lambda
 Ƛ| latin capital letter lambda with stroke
+꟝| latin capital letter closed omega
+꟢| latin capital letter r with long leg
 ꟱| modifier letter capital s
 ꟲ| modifier letter capital c
 ꟳ| modifier letter capital f
@@ -13763,6 +13779,8 @@ z| latin small letter z
 ꭩ| modifier letter small turned w
 ꭪| modifier letter left tack
 ꭫| modifier letter right tack
+꭬| latin capital letter script r
+꭭| latin capital letter script r with ring
 ꭰ| cherokee small letter a
 ꭱ| cherokee small letter e
 ꭲ| cherokee small letter i
@@ -17134,6 +17152,11 @@ z| latin small letter z
 𐞸| modifier letter alveolar click
 𐞹| modifier letter retroflex click with retroflex hook
 𐞺| modifier letter small s with curl
+𐞻| modifier letter small turned t
+𐞼| modifier letter inverted glottal stop
+𐞽| modifier letter stretched c
+𐞾| modifier letter small turned k
+𐞿| modifier letter small esh with double bar
 𐠀| cypriot syllable a
 𐠁| cypriot syllable e
 𐠂| cypriot syllable i
@@ -18210,6 +18233,8 @@ z| latin small letter z
 𐻅| arabic small yeh barree with two dots below
 𐻆| arabic letter thin noon
 𐻇| arabic letter yeh with four dots below
+𐻉| arabic small baseline fatha
+𐻊| arabic small baseline dotless head of khah
 𐻐| arabic biblical end of verse
 𐻑| arabic ligature alayhaa as-salaatu was-salaam
 𐻒| arabic ligature alayhim as-salaatu was-salaam
@@ -18219,6 +18244,28 @@ z| latin small letter z
 𐻖| arabic ligature quddisa sirruhumaa
 𐻗| arabic ligature quddisat asraaruhum
 𐻘| arabic ligature nawwara allaahu marqadah
+𐻙| arabic crown letter beh
+𐻚| arabic crown letter peh
+𐻛| arabic crown letter teh
+𐻜| arabic crown letter theh
+𐻝| arabic crown letter jeem
+𐻞| arabic crown letter hah
+𐻟| arabic crown letter khah
+𐻠| arabic crown letter seen
+𐻡| arabic crown letter sheen
+𐻢| arabic crown letter sad
+𐻣| arabic crown letter dad
+𐻤| arabic crown letter tah
+𐻥| arabic crown letter zah
+𐻦| arabic crown letter ain
+𐻧| arabic crown letter ghain
+𐻨| arabic crown letter feh
+𐻩| arabic crown letter qaf
+𐻪| arabic crown letter kaf
+𐻫| arabic crown letter meem
+𐻬| arabic crown letter noon
+𐻭| arabic crown letter heh
+𐻮| arabic crown letter yeh
 𐼀| old sogdian letter aleph
 𐼁| old sogdian letter final aleph
 𐼂| old sogdian letter beth
@@ -19822,6 +19869,7 @@ z| latin small letter z
 𑬇| devanagari sign western nine-like bhale
 𑬈| devanagari sign reversed nine-like bhale
 𑬉| devanagari sign mindu
+𑬊| devanagari letter alternate ddda
 𑯀| sunuwar letter devi
 𑯁| sunuwar letter tasla
 𑯂| sunuwar letter eko
@@ -20142,6 +20190,7 @@ z| latin small letter z
 𑷧| tolong siki digit seven
 𑷨| tolong siki digit eight
 𑷩| tolong siki digit nine
+𑷱| bengali letter alternate bargiya ba
 𑻠| makasar letter ka
 𑻡| makasar letter ga
 𑻢| makasar letter nga
@@ -21319,11 +21368,23 @@ z| latin small letter z
 𒑬| cuneiform numeric sign seven u variant form
 𒑭| cuneiform numeric sign eight u variant form
 𒑮| cuneiform numeric sign nine u variant form
+𒑯| cuneiform numeric sign seven ash tenu
 𒑰| cuneiform punctuation sign old assyrian word divider
 𒑱| cuneiform punctuation sign vertical colon
 𒑲| cuneiform punctuation sign diagonal colon
 𒑳| cuneiform punctuation sign diagonal tricolon
 𒑴| cuneiform punctuation sign diagonal quadcolon
+𒑵| cuneiform numeric sign eight ash tenu
+𒑶| cuneiform numeric sign nine ash tenu
+𒑷| cuneiform numeric sign ash times one dish tenu
+𒑸| cuneiform numeric sign ash times two dish tenu
+𒑹| cuneiform numeric sign ash times three dish tenu
+𒑺| cuneiform numeric sign ash times four dish tenu
+𒑻| cuneiform numeric sign ash times five dish tenu
+𒑼| cuneiform numeric sign ash times six dish tenu
+𒑽| cuneiform numeric sign ash times seven dish tenu
+𒑾| cuneiform numeric sign ash times eight dish tenu
+𒑿| cuneiform numeric sign ash times nine dish tenu
 𒒀| cuneiform sign ab times nun tenu
 𒒁| cuneiform sign ab times shu2
 𒒂| cuneiform sign ad times esh2
@@ -21520,6 +21581,317 @@ z| latin small letter z
 𒕁| cuneiform sign za7
 𒕂| cuneiform sign zu over zu plus sar
 𒕃| cuneiform sign zu5 times three dish tenu
+𒕐| cuneiform numeric sign one n01
+𒕑| cuneiform numeric sign two n01
+𒕒| cuneiform numeric sign three n01
+𒕓| cuneiform numeric sign four n01
+𒕔| cuneiform numeric sign five n01
+𒕕| cuneiform numeric sign six n01
+𒕖| cuneiform numeric sign seven n01
+𒕗| cuneiform numeric sign eight n01
+𒕘| cuneiform numeric sign nine n01
+𒕙| cuneiform numeric sign one n08
+𒕚| cuneiform numeric sign two n08
+𒕛| cuneiform numeric sign three n08
+𒕜| cuneiform numeric sign four n08
+𒕝| cuneiform numeric sign five n08
+𒕞| cuneiform numeric sign six n08
+𒕟| cuneiform numeric sign seven n08
+𒕠| cuneiform numeric sign eight n08
+𒕡| cuneiform numeric sign nine n08
+𒕢| cuneiform numeric sign one n14
+𒕣| cuneiform numeric sign two n14
+𒕤| cuneiform numeric sign three n14
+𒕥| cuneiform numeric sign four n14
+𒕦| cuneiform numeric sign five n14
+𒕧| cuneiform numeric sign six n14
+𒕨| cuneiform numeric sign seven n14
+𒕩| cuneiform numeric sign eight n14
+𒕪| cuneiform numeric sign nine n14
+𒕫| cuneiform numeric sign one n34
+𒕬| cuneiform numeric sign two n34
+𒕭| cuneiform numeric sign three n34
+𒕮| cuneiform numeric sign four n34
+𒕯| cuneiform numeric sign five n34
+𒕰| cuneiform numeric sign six n34
+𒕱| cuneiform numeric sign seven n34
+𒕲| cuneiform numeric sign eight n34
+𒕳| cuneiform numeric sign nine n34
+𒕴| cuneiform numeric sign one n48
+𒕵| cuneiform numeric sign two n48
+𒕶| cuneiform numeric sign three n48
+𒕷| cuneiform numeric sign four n48
+𒕸| cuneiform numeric sign five n48
+𒕹| cuneiform numeric sign one n45
+𒕺| cuneiform numeric sign two n45
+𒕻| cuneiform numeric sign three n45
+𒕼| cuneiform numeric sign four n45
+𒕽| cuneiform numeric sign five n45
+𒕾| cuneiform numeric sign six n45
+𒕿| cuneiform numeric sign seven n45
+𒖀| cuneiform numeric sign eight n45
+𒖁| cuneiform numeric sign nine n45
+𒖂| cuneiform numeric sign one n50
+𒖃| cuneiform numeric sign two n50
+𒖄| cuneiform numeric sign three n50
+𒖅| cuneiform numeric sign four n50
+𒖆| cuneiform numeric sign five n50
+𒖇| cuneiform numeric sign one eighth iku curved
+𒖈| cuneiform numeric sign one eighth iku curved variant form
+𒖉| cuneiform numeric sign one n01 reversed
+𒖊| cuneiform numeric sign one quarter iku curved variant form
+𒖋| cuneiform numeric sign one half iku curved variant form
+𒖌| cuneiform numeric sign one n22
+𒖍| cuneiform numeric sign two n22
+𒖎| cuneiform numeric sign one buru curved
+𒖏| cuneiform numeric sign two buru curved
+𒖐| cuneiform numeric sign three buru curved
+𒖑| cuneiform numeric sign four buru curved
+𒖒| cuneiform numeric sign five buru curved
+𒖓| cuneiform numeric sign one ban2 curved
+𒖔| cuneiform numeric sign two ban2 curved
+𒖕| cuneiform numeric sign three ban2 curved
+𒖖| cuneiform numeric sign four ban2 curved
+𒖗| cuneiform numeric sign five ban2 curved
+𒖘| cuneiform numeric sign ninda2 times she plus one ash curved
+𒖙| cuneiform numeric sign ninda2 times she plus two ash curved
+𒖚| cuneiform numeric sign one n51
+𒖛| cuneiform numeric sign two n51
+𒖜| cuneiform numeric sign three n51
+𒖝| cuneiform numeric sign four n51
+𒖞| cuneiform numeric sign five n51
+𒖟| cuneiform numeric sign six n51
+𒖠| cuneiform numeric sign seven n51
+𒖡| cuneiform numeric sign eight n51
+𒖢| cuneiform numeric sign nine n51
+𒖣| cuneiform numeric sign one n54
+𒖤| cuneiform numeric sign two n54
+𒖥| cuneiform numeric sign three n54
+𒖦| cuneiform numeric sign four n54
+𒖧| cuneiform numeric sign five n54
+𒖨| cuneiform numeric sign one n56
+𒖩| cuneiform numeric sign two n56
+𒖪| cuneiform numeric sign one n24
+𒖫| cuneiform numeric sign one n26
+𒖬| cuneiform numeric sign one n28
+𒖭| cuneiform numeric sign one n29a
+𒖮| cuneiform numeric sign one n29b
+𒖯| cuneiform numeric sign one n30a
+𒖰| cuneiform numeric sign one n30c
+𒖱| cuneiform numeric sign one n30d
+𒖲| cuneiform numeric sign one n30e
+𒖳| cuneiform numeric sign one n31
+𒖴| cuneiform numeric sign one n32
+𒖵| cuneiform numeric sign one n33
+𒖶| cuneiform numeric sign one n39a
+𒖷| cuneiform numeric sign two n39a
+𒖸| cuneiform numeric sign three n39a
+𒖹| cuneiform numeric sign four n39a
+𒖺| cuneiform numeric sign one n39b
+𒖻| cuneiform numeric sign two n39b
+𒖼| cuneiform numeric sign three n39b
+𒖽| cuneiform numeric sign four n39b
+𒖾| cuneiform numeric sign one n02
+𒖿| cuneiform numeric sign two n02
+𒗀| cuneiform numeric sign three n02
+𒗁| cuneiform numeric sign four n02
+𒗂| cuneiform numeric sign five n02
+𒗃| cuneiform numeric sign six n02
+𒗄| cuneiform numeric sign seven n02
+𒗅| cuneiform numeric sign eight n02
+𒗆| cuneiform numeric sign nine n02
+𒗇| cuneiform numeric sign one n15
+𒗈| cuneiform numeric sign two n15
+𒗉| cuneiform numeric sign three n15
+𒗊| cuneiform numeric sign four n15
+𒗋| cuneiform numeric sign five n15
+𒗌| cuneiform numeric sign one n35
+𒗍| cuneiform numeric sign two n35
+𒗎| cuneiform numeric sign three n35
+𒗏| cuneiform numeric sign four n35
+𒗐| cuneiform numeric sign five n35
+𒗑| cuneiform numeric sign one n06
+𒗒| cuneiform numeric sign two n06
+𒗓| cuneiform numeric sign three n06
+𒗔| cuneiform numeric sign four n06
+𒗕| cuneiform numeric sign five n06
+𒗖| cuneiform numeric sign six n06
+𒗗| cuneiform numeric sign seven n06
+𒗘| cuneiform numeric sign eight n06
+𒗙| cuneiform numeric sign nine n06
+𒗚| cuneiform numeric sign one n21
+𒗛| cuneiform numeric sign two n21
+𒗜| cuneiform numeric sign three n21
+𒗝| cuneiform numeric sign four n21
+𒗞| cuneiform numeric sign five n21
+𒗟| cuneiform numeric sign one n38
+𒗠| cuneiform numeric sign one n52
+𒗡| cuneiform numeric sign two n52
+𒗢| cuneiform numeric sign three n52
+𒗣| cuneiform numeric sign four n52
+𒗤| cuneiform numeric sign five n52
+𒗥| cuneiform numeric sign six n52
+𒗦| cuneiform numeric sign seven n52
+𒗧| cuneiform numeric sign eight n52
+𒗨| cuneiform numeric sign nine n52
+𒗩| cuneiform numeric sign one n60
+𒗪| cuneiform numeric sign one n24a
+𒗫| cuneiform numeric sign one n40
+𒗬| cuneiform numeric sign two n40
+𒗭| cuneiform numeric sign three n40
+𒗮| cuneiform numeric sign four n40
+𒗯| cuneiform numeric sign one n03
+𒗰| cuneiform numeric sign two n03
+𒗱| cuneiform numeric sign three n03
+𒗲| cuneiform numeric sign four n03
+𒗳| cuneiform numeric sign five n03
+𒗴| cuneiform numeric sign one n18
+𒗵| cuneiform numeric sign two n18
+𒗶| cuneiform numeric sign three n18
+𒗷| cuneiform numeric sign four n18
+𒗸| cuneiform numeric sign five n18
+𒗹| cuneiform numeric sign six n18
+𒗺| cuneiform numeric sign seven n18
+𒗻| cuneiform numeric sign eight n18
+𒗼| cuneiform numeric sign nine n18
+𒗽| cuneiform numeric sign one n45a
+𒗾| cuneiform numeric sign one n24b
+𒗿| cuneiform numeric sign one n26b
+𒘀| cuneiform numeric sign one n28b
+𒘁| cuneiform numeric sign one n29ab
+𒘂| cuneiform numeric sign one n41
+𒘃| cuneiform numeric sign two n41
+𒘄| cuneiform numeric sign three n41
+𒘅| cuneiform numeric sign four n41
+𒘆| cuneiform numeric sign one n04
+𒘇| cuneiform numeric sign two n04
+𒘈| cuneiform numeric sign three n04
+𒘉| cuneiform numeric sign four n04
+𒘊| cuneiform numeric sign five n04
+𒘋| cuneiform numeric sign one n19
+𒘌| cuneiform numeric sign two n19
+𒘍| cuneiform numeric sign three n19
+𒘎| cuneiform numeric sign four n19
+𒘏| cuneiform numeric sign five n19
+𒘐| cuneiform numeric sign six n19
+𒘑| cuneiform numeric sign seven n19
+𒘒| cuneiform numeric sign eight n19
+𒘓| cuneiform numeric sign nine n19
+𒘔| cuneiform numeric sign one n46
+𒘕| cuneiform numeric sign two n46
+𒘖| cuneiform numeric sign one n36
+𒘗| cuneiform numeric sign two n36
+𒘘| cuneiform numeric sign three n36
+𒘙| cuneiform numeric sign four n36
+𒘚| cuneiform numeric sign five n36
+𒘛| cuneiform numeric sign six n36
+𒘜| cuneiform numeric sign seven n36
+𒘝| cuneiform numeric sign eight n36
+𒘞| cuneiform numeric sign nine n36
+𒘟| cuneiform numeric sign one n49
+𒘠| cuneiform numeric sign two n49
+𒘡| cuneiform numeric sign three n49
+𒘢| cuneiform numeric sign four n49
+𒘣| cuneiform numeric sign one n25
+𒘤| cuneiform numeric sign one n27
+𒘥| cuneiform numeric sign one n28c
+𒘦| cuneiform numeric sign one n29ac
+𒘧| cuneiform numeric sign one n30ac
+𒘨| cuneiform numeric sign one n30cc
+𒘩| cuneiform numeric sign one n42a
+𒘪| cuneiform numeric sign two n42a
+𒘫| cuneiform numeric sign three n42a
+𒘬| cuneiform numeric sign four n42a
+𒘭| cuneiform numeric sign one n42b
+𒘮| cuneiform numeric sign two n42b
+𒘯| cuneiform numeric sign three n42b
+𒘰| cuneiform numeric sign four n42b
+𒘱| cuneiform numeric sign one n05
+𒘲| cuneiform numeric sign two n05
+𒘳| cuneiform numeric sign three n05
+𒘴| cuneiform numeric sign four n05
+𒘵| cuneiform numeric sign five n05
+𒘶| cuneiform numeric sign one n20
+𒘷| cuneiform numeric sign two n20
+𒘸| cuneiform numeric sign three n20
+𒘹| cuneiform numeric sign four n20
+𒘺| cuneiform numeric sign five n20
+𒘻| cuneiform numeric sign six n20
+𒘼| cuneiform numeric sign seven n20
+𒘽| cuneiform numeric sign eight n20
+𒘾| cuneiform numeric sign nine n20
+𒘿| cuneiform numeric sign one n47
+𒙀| cuneiform numeric sign two n47
+𒙁| cuneiform numeric sign one n37
+𒙂| cuneiform numeric sign two n37
+𒙃| cuneiform numeric sign one n09
+𒙄| cuneiform numeric sign one n11
+𒙅| cuneiform numeric sign one n12
+𒙆| cuneiform numeric sign one n07a
+𒙇| cuneiform numeric sign two n07a
+𒙈| cuneiform numeric sign three n07a
+𒙉| cuneiform numeric sign one n07b
+𒙊| cuneiform numeric sign two n07b
+𒙋| cuneiform numeric sign three n07b
+𒙌| cuneiform numeric sign one n01 flat
+𒙍| cuneiform numeric sign two n01 flat
+𒙎| cuneiform numeric sign three n01 flat
+𒙏| cuneiform numeric sign four n01 flat
+𒙐| cuneiform numeric sign five n01 flat
+𒙑| cuneiform numeric sign six n01 flat
+𒙒| cuneiform numeric sign seven n01 flat
+𒙓| cuneiform numeric sign eight n01 flat
+𒙔| cuneiform numeric sign nine n01 flat
+𒙕| cuneiform numeric sign one n08 flat
+𒙖| cuneiform numeric sign one n14 flat
+𒙗| cuneiform numeric sign two n14 flat
+𒙘| cuneiform numeric sign three n14 flat
+𒙙| cuneiform numeric sign four n14 flat
+𒙚| cuneiform numeric sign five n14 flat
+𒙛| cuneiform numeric sign six n14 flat
+𒙜| cuneiform numeric sign seven n14 flat
+𒙝| cuneiform numeric sign eight n14 flat
+𒙞| cuneiform numeric sign nine n14 flat
+𒙟| cuneiform numeric sign one n34 flat
+𒙠| cuneiform numeric sign two n34 flat
+𒙡| cuneiform numeric sign three n34 flat
+𒙢| cuneiform numeric sign four n34 flat
+𒙣| cuneiform numeric sign five n34 flat
+𒙤| cuneiform numeric sign six n34 flat
+𒙥| cuneiform numeric sign seven n34 flat
+𒙦| cuneiform numeric sign eight n34 flat
+𒙧| cuneiform numeric sign nine n34 flat
+𒙨| cuneiform numeric sign one n45 flat
+𒙩| cuneiform numeric sign two n45 flat
+𒙪| cuneiform numeric sign one n22 flat
+𒙫| cuneiform numeric sign two n22 flat
+𒙬| cuneiform numeric sign one n51 flat
+𒙭| cuneiform numeric sign two n51 flat
+𒙮| cuneiform numeric sign three n51 flat
+𒙯| cuneiform numeric sign four n51 flat
+𒙰| cuneiform numeric sign five n51 flat
+𒙱| cuneiform numeric sign six n51 flat
+𒙲| cuneiform numeric sign seven n51 flat
+𒙳| cuneiform numeric sign eight n51 flat
+𒙴| cuneiform numeric sign nine n51 flat
+𒙵| cuneiform numeric sign one n34 flat tenu
+𒙶| cuneiform numeric sign one n04 flat
+𒙷| cuneiform numeric sign two n04 flat
+𒙸| cuneiform numeric sign three n04 flat
+𒙹| cuneiform numeric sign four n04 flat
+𒙺| cuneiform numeric sign five n04 flat
+𒙻| cuneiform numeric sign one n19 flat
+𒙼| cuneiform numeric sign two n19 flat
+𒙽| cuneiform numeric sign three n19 flat
+𒙾| cuneiform numeric sign four n19 flat
+𒙿| cuneiform numeric sign five n19 flat
+𒚀| cuneiform numeric sign six n19 flat
+𒚁| cuneiform numeric sign seven n19 flat
+𒚂| cuneiform numeric sign eight n19 flat
+𒚃| cuneiform numeric sign nine n19 flat
+𒚄| cuneiform numeric sign one n46 flat
+𒚅| cuneiform numeric sign two n46 flat
+𒚆| cuneiform numeric sign one n36 flat
 𒾐| cypro-minoan sign cm001
 𒾑| cypro-minoan sign cm002
 𒾒| cypro-minoan sign cm004
@@ -29718,6 +30090,11 @@ z| latin small letter z
 𘳓| khitan small script character-18cd3
 𘳔| khitan small script character-18cd4
 𘳕| khitan small script character-18cd5
+𘳖| khitan small script character-18cd6
+𘳗| khitan small script character-18cd7
+𘳘| khitan small script character-18cd8
+𘳙| khitan small script character-18cd9
+𘳚| khitan small script character-18cda
 𘳿| khitan small script character-18cff
 𘶀| tangut component-769
 𘶁| tangut component-770
@@ -29834,6 +30211,57 @@ z| latin small letter z
 𘷰| tangut component-881
 𘷱| tangut component-882
 𘷲| tangut component-883
+𙆠| jurchen radical-01
+𙆡| jurchen radical-02
+𙆢| jurchen radical-03
+𙆣| jurchen radical-04
+𙆤| jurchen radical-05
+𙆥| jurchen radical-06
+𙆦| jurchen radical-07
+𙆧| jurchen radical-08
+𙆨| jurchen radical-09
+𙆩| jurchen radical-10
+𙆪| jurchen radical-11
+𙆫| jurchen radical-12
+𙆬| jurchen radical-13
+𙆭| jurchen radical-14
+𙆮| jurchen radical-15
+𙆯| jurchen radical-16
+𙆰| jurchen radical-17
+𙆱| jurchen radical-18
+𙆲| jurchen radical-19
+𙆳| jurchen radical-20
+𙆴| jurchen radical-21
+𙆵| jurchen radical-22
+𙆶| jurchen radical-23
+𙆷| jurchen radical-24
+𙆸| jurchen radical-25
+𙆹| jurchen radical-26
+𙆺| jurchen radical-27
+𙆻| jurchen radical-28
+𙆼| jurchen radical-29
+𙆽| jurchen radical-30
+𙆾| jurchen radical-31
+𙆿| jurchen radical-32
+𙇀| jurchen radical-33
+𙇁| jurchen radical-34
+𙇂| jurchen radical-35
+𙇃| jurchen radical-36
+𙇄| jurchen radical-37
+𙇅| jurchen radical-38
+𙇆| jurchen radical-39
+𙇇| jurchen radical-40
+𙇈| jurchen radical-41
+𙇉| jurchen radical-42
+𙇊| jurchen radical-43
+𙇋| jurchen radical-44
+𙇌| jurchen radical-45
+𙇍| jurchen radical-46
+𙇎| jurchen radical-47
+𙇏| jurchen radical-48
+𙇐| jurchen radical-49
+𙇑| jurchen radical-50
+𙇒| jurchen radical-51
 𚿰| katakana letter minnan tone-2
 𚿱| katakana letter minnan tone-3
 𚿲| katakana letter minnan tone-4
@@ -30138,6 +30566,12 @@ z| latin small letter z
 𛄠| katakana letter archaic yi
 𛄡| katakana letter archaic ye
 𛄢| katakana letter archaic wu
+𛄣| hiragana digraph koto
+𛄤| katakana digraph toki
+𛄥| katakana digraph tote
+𛄦| katakana digraph yori
+𛄧| katakana letter alternate ne
+𛄨| katakana letter alternate wi
 𛄲| hiragana letter small ko
 𛅐| hiragana letter small wi
 𛅑| hiragana letter small we
@@ -30147,6 +30581,7 @@ z| latin small letter z
 𛅥| katakana letter small we
 𛅦| katakana letter small wo
 𛅧| katakana letter small n
+𛅨| katakana letter small archaic ye
 𛅰| nushu character-1b170
 𛅱| nushu character-1b171
 𛅲| nushu character-1b172
@@ -31400,6 +31835,12 @@ z| latin small letter z
 𜻎| bellona
 𜻏| amphitrite
 𜻐| leukothea
+𜻒| alchemical symbol for oil inverted
+𜻓| alchemical symbol for moon-jupiter
+𜻔| alchemical symbol for salt of tartar
+𜻝| square root of square root
+𜻞| square root of square root of square root
+𜻟| square root of square root of square root of square root
 𜻠| geomantic figure populus
 𜻡| geomantic figure tristitia
 𜻢| geomantic figure albus
@@ -31417,6 +31858,19 @@ z| latin small letter z
 𜻮| geomantic figure cauda draconis
 𜻯| geomantic figure via
 𜻰| medium small white circle with horizontal bar
+𜻱| leibnizian division sign
+𜻲| leibnizian multiplication sign
+𜻳| leibnizian multiplication-division sign
+𜻴| leibnizian fraction reduction sign-1
+𜻵| leibnizian fraction reduction sign-2
+𜻶| sector with chord
+𜻷| sector with double arc
+𜻸| sector with chord and dotted arc
+𜻹| measured angle with double arc
+𜻺| measured angle with concave arc
+𜻻| measured angle with double concave arc
+𜻼| angle opening up
+𜻽| hyperbola
 𜽐| znamenny neume kryuk
 𜽑| znamenny neume kryuk tikhy
 𜽒| znamenny neume paraklit
@@ -31982,6 +32436,27 @@ z| latin small letter z
 𝇨| musical symbol kievan flat sign
 𝇩| musical symbol sori
 𝇪| musical symbol koron
+𝇫| musical symbol half sharp
+𝇬| musical symbol one and a half sharp
+𝇭| musical symbol reversed flat
+𝇮| musical symbol reversed flat and flat
+𝇯| musical symbol half sharp up
+𝇰| musical symbol half sharp down
+𝇱| musical symbol one and a half sharp up
+𝇲| musical symbol one and a half sharp down
+𝇳| musical symbol reversed flat up
+𝇴| musical symbol reversed flat down
+𝇵| musical symbol reversed flat and flat up
+𝇶| musical symbol reversed flat and flat down
+𝇷| musical symbol digit two with stroke
+𝇸| musical symbol digit four with stroke
+𝇹| musical symbol digit five with stroke
+𝇺| musical symbol digit six with stroke
+𝇻| musical symbol digit seven with stroke
+𝇼| musical symbol digit nine with stroke
+𝇽| musical symbol digit five with low stroke
+𝇾| musical symbol digit seven with low stroke
+𝇿| musical symbol longa rest
 𝈀| greek vocal notation symbol-1
 𝈁| greek vocal notation symbol-2
 𝈂| greek vocal notation symbol-3
@@ -32049,6 +32524,48 @@ z| latin small letter z
 𝉀| greek instrumental notation symbol-53
 𝉁| greek instrumental notation symbol-54
 𝉅| greek musical leimma
+𝉓| musical symbol two hundred fifty-sixth rest
+𝉔| musical symbol five hundred twelfth rest
+𝉕| musical symbol one thousand twenty-fourth rest
+𝉖| musical symbol flat with stroke
+𝉗| musical symbol flat with double stroke
+𝉘| musical symbol flat with double stem
+𝉙| musical symbol half sharp with stroke
+𝉚| musical symbol sharp with stroke
+𝉝| musical symbol fingered tremolo-4
+𝉞| musical symbol fingered tremolo-5
+𝉠| musical symbol triple flat
+𝉡| musical symbol suspension
+𝉢| musical symbol heavy double barline
+𝉣| musical symbol system divider
+𝉤| musical symbol niente
+𝉥| musical symbol crescendo with ring
+𝉦| musical symbol decrescendo with ring
+𝉧| musical symbol diamond notehead whole
+𝉨| musical symbol diamond notehead white
+𝉩| musical symbol diamond notehead black
+𝉪| musical symbol diamond notehead half-filled
+𝉫| musical symbol triangular fermata
+𝉬| musical symbol double triangular fermata
+𝉭| musical symbol square fermata
+𝉮| musical symbol double square fermata
+𝉯| musical symbol henze long fermata
+𝉰| musical symbol henze short fermata
+𝉱| musical symbol curlew
+𝉲| musical symbol salzedo breath mark
+𝉳| musical symbol organ pedal heel
+𝉴| musical symbol organ pedal toe
+𝉵| musical symbol g clef optionally ottava bassa
+𝉶| musical symbol double g clef
+𝉷| musical symbol g clef ottava bassa with c clef
+𝉸| musical symbol c clef ottava bassa
+𝉹| musical symbol g clef quindicesima alta
+𝉺| musical symbol g clef quindicesima bassa
+𝉻| musical symbol f clef quindicesima alta
+𝉼| musical symbol f clef quindicesima bassa
+𝉽| musical symbol c clef quindicesima bassa
+𝉾| musical symbol tablature clef
+𝉿| musical symbol arpeggiato up with arrow
 𝋀| kaktovik numeral zero
 𝋁| kaktovik numeral one
 𝋂| kaktovik numeral two
@@ -32855,6 +33372,7 @@ z| latin small letter z
 𝚣| mathematical monospace small z
 𝚤| mathematical italic small dotless i
 𝚥| mathematical italic small dotless j
+𝚦| mathematical italic small ligature long s with descender s
 𝚨| mathematical bold capital alpha
 𝚩| mathematical bold capital beta
 𝚪| mathematical bold capital gamma
@@ -33742,6 +34260,35 @@ z| latin small letter z
 𝪉| signwriting semicolon
 𝪊| signwriting colon
 𝪋| signwriting parenthesis
+𝬀| leibnizian equals sign
+𝬁| leibnizian equals sign with double verticals
+𝬂| leibnizian equals sign with small s
+𝬃| leibnizian greater-than
+𝬄| leibnizian less-than
+𝬅| leibnizian greater-than with small p
+𝬆| leibnizian less-than with small p
+𝬇| leibnizian greater-than or less-than
+𝬈| inverted square left open box operator
+𝬉| inverted square right open box operator
+𝬊| two-line greater-than
+𝬋| two-line less-than
+𝬌| commensurability
+𝬍| incommensurability
+𝬎| commensurability in square
+𝬏| incommensurability in square
+𝬐| cartesian equals sign
+𝬑| leibnizian congruence
+𝬒| leibnizian congruence with vertical bar
+𝬓| leibnizian congruence-2
+𝬔| leibnizian congruence-2 inverted
+𝬕| leibnizian congruence-2 with horizontal bar
+𝬖| leibnizian congruence-2 with horizontal and vertical bar
+𝬗| leibnizian coincidence
+𝬘| inverted lazy s over lazy s
+𝬙| leibnizian similarity
+𝬚| leibnizian similarity-2
+𝬛| leibnizian dissimilarity
+𝬜| facit symbol
 𝼀| latin small letter feng digraph with trill
 𝼁| latin small letter reversed script g
 𝼂| latin letter small capital turned g
@@ -33773,12 +34320,163 @@ z| latin small letter z
 𝼜| latin small letter tesh digraph with retroflex hook
 𝼝| latin small letter c with retroflex hook
 𝼞| latin small letter s with curl
+𝼟| latin small letter d-eth digraph
+𝼠| latin small letter d-lezh digraph
+𝼡| latin small letter d-lezh digraph with retroflex hook
+𝼢| latin small letter tl digraph with belt
+𝼣| latin small letter tl digraph with retroflex hook and belt
+𝼤| latin small letter t-theta digraph
 𝼥| latin small letter d with mid-height left hook
 𝼦| latin small letter l with mid-height left hook
 𝼧| latin small letter n with mid-height left hook
 𝼨| latin small letter r with mid-height left hook
 𝼩| latin small letter s with mid-height left hook
 𝼪| latin small letter t with mid-height left hook
+𝼫| latin small letter dezh digraph with curl
+𝼬| latin small letter tesh digraph with curl
+𝼭| latin small letter d with hook and palatal hook
+𝼮| latin small letter dz digraph with palatal hook
+𝼯| latin small letter eth with palatal hook
+𝼰| latin letter small capital g with palatal hook
+𝼱| latin small letter gamma with palatal hook
+𝼲| latin small letter h with stroke and palatal hook
+𝼳| latin small letter phi with palatal hook
+𝼴| latin small letter q with palatal hook
+𝼵| latin letter small capital r with palatal hook
+𝼶| latin letter small capital inverted r with palatal hook
+𝼷| latin small letter r with tail and palatal hook
+𝼸| latin small letter ts digraph with palatal hook
+𝼹| latin small letter v with hook and palatal hook
+𝼺| latin letter pharyngeal voiced fricative with palatal hook
+𝼻| latin small letter beta with palatal hook
+𝼼| latin small letter theta with palatal hook
+𝼽| latin small letter chi with palatal hook
+𝼾| latin small letter barred turned h
+𝼿| latin small letter barred w
+𝽀| latin capital letter barred a
+𝽁| latin small letter barred a
+𝽂| latin small letter barred open o
+𝽃| latin letter small capital barred e
+𝽄| latin small letter barred open e
+𝽅| latin small letter g with stroke and palatal hook
+𝽆| latin small letter barred h
+𝽇| latin small letter barred h with hook
+𝽈| latin capital letter barred k
+𝽉| latin small letter barred k
+𝽊| latin capital letter barred m
+𝽋| latin small letter barred m
+𝽌| latin small letter barred m with hook
+𝽍| latin capital letter barred n
+𝽎| latin small letter barred n
+𝽏| latin small letter barred eng
+𝽐| latin small letter turned r with stroke
+𝽑| latin capital letter barred v
+𝽒| latin small letter barred v
+𝽓| latin small letter barred closed omega
+𝽔| latin small letter barred chi
+𝽕| latin small letter y with low stroke
+𝽖| latin letter glottal stop with double stroke
+𝽗| latin small letter turned r with mid-height left hook
+𝽘| latin small letter split o
+𝽙| latin small letter split u
+𝽚| latin small letter half a
+𝽛| latin small letter stretched c-h digraph
+𝽜| latin small letter lunate ee
+𝽝| latin small letter ie
+𝽞| latin small letter oi digraph
+𝽟| latin small letter ou digraph
+𝽠| latin small letter omega with loop
+𝽡| latin small letter r with left tie
+𝽢| latin small letter esh-h digraph
+𝽣| latin small letter stretched t-h digraph
+𝽤| latin small letter reversed t-h digraph
+𝽥| latin small letter wh digraph
+𝽦| latin small letter reversed z
+𝽧| latin small letter lezh with curl
+𝽨| latin capital letter phonotypic a with swash
+𝽩| latin small letter phonotypic a with swash
+𝽪| latin capital letter phonotypic roundtop a
+𝽫| latin small letter phonotypic roundtop a
+𝽬| latin capital letter reversed scruple
+𝽭| latin small letter reversed scruple
+𝽮| latin capital letter phonotypic diphthong ai
+𝽯| latin small letter phonotypic diphthong ai
+𝽰| latin small letter i with pigtail at bottom
+𝽱| latin small letter stretched i
+𝽲| latin capital letter o with curl
+𝽳| latin small letter o with curl
+𝽴| latin capital letter closed omega with long stem
+𝽵| latin small letter closed omega with long stem
+𝽶| latin capital letter turned closed omega
+𝽷| latin small letter turned closed omega
+𝽸| latin capital letter phonotypic th
+𝽹| latin small letter phonotypic th
+𝽺| latin capital letter u with hook tail
+𝽻| latin small letter u with hook tail
+𝽼| latin capital letter u with notch at bottom
+𝽽| latin small letter u with notch at bottom
+𝽾| latin capital letter reversed u
+𝽿| latin small letter reversed u
+𝾀| latin capital letter a with topbar
+𝾁| latin capital letter e with bent topbar
+𝾐| latin small letter c with low slash
+𝾑| latin small letter c with looped cedilla
+𝾒| latin small letter c with right loop
+𝾓| latin small letter d rotunda with descending crossing loop
+𝾔| latin small letter r rotunda with loop
+𝾕| latin small ligature long s with descender s
+𝾖| latin small letter long s with top loop
+𝿍| modifier letter small turned r with mid-height left hook
+𝿎| modifier letter small split o
+𝿏| modifier letter small split u
+𝿐| latin subscript small letter gamma
+𝿑| modifier letter small capital p
+𝿒| modifier letter small b with stroke
+𝿓| modifier letter small d with stroke
+𝿔| modifier letter small g with stroke
+𝿕| modifier letter small l with stroke
+𝿖| modifier letter small l with bar
+𝿗| modifier letter small turned r with stroke
+𝿘| modifier letter small barred turned h
+𝿙| modifier letter small j with stroke
+𝿚| modifier letter small upsilon with stroke
+𝿛| modifier letter small barred w
+𝿜| modifier letter small n with long right leg
+𝿝| modifier letter small r with long leg
+𝿞| modifier letter small db digraph
+𝿟| modifier letter small qp digraph
+𝿠| modifier letter small dezh digraph with curl
+𝿡| modifier letter small dezh digraph with retroflex hook
+𝿢| modifier letter small esh with curl
+𝿣| modifier letter small esh with retroflex hook
+𝿤| modifier letter small tesh digraph with curl
+𝿥| modifier letter small tesh digraph with retroflex hook
+𝿦| modifier letter small ezh with curl
+𝿧| modifier letter small ezh with retroflex hook
+𝿨| modifier letter small capital d
+𝿩| modifier letter small capital a
+𝿪| modifier letter small capital e
+𝿫| modifier letter small reversed r with fishhook
+𝿬| modifier letter small squat reversed esh
+𝿭| modifier letter small turned h with fishhook
+𝿮| modifier letter small turned h with fishhook and tail
+𝿯| modifier letter small d with curl
+𝿰| modifier letter small l with curl
+𝿱| modifier letter small n with curl
+𝿲| modifier letter small t with curl
+𝿳| modifier letter small greek psi
+𝿴| modifier letter small greek omega
+𝿵| modifier letter small d with palatal hook
+𝿶| modifier letter small h with palatal hook
+𝿷| modifier letter small n with palatal hook
+𝿸| modifier letter small s with palatal hook
+𝿹| modifier letter small z with palatal hook
+𝿺| modifier letter small c with hook
+𝿻| modifier letter small k with hook
+𝿼| modifier letter small p with hook
+𝿽| modifier letter small q with hook
+𝿾| modifier letter small t with hook
+𝿿| modifier letter small t with hook and retroflex hook
 𞀰| modifier letter cyrillic small a
 𞀱| modifier letter cyrillic small be
 𞀲| modifier letter cyrillic small ve
@@ -35107,6 +35805,7 @@ z| latin small letter z
 🆫| squared uhd
 🆬| squared vod
 🆭| mask work symbol
+🆮| tomobiki symbol
 🇦| regional indicator symbol letter a
 🇦🇨| flag: ascension island # emoji
 🇦🇩| flag: andorra # emoji
@@ -35216,7 +35915,7 @@ z| latin small letter z
 🇬🇾| flag: guyana # emoji
 🇭| regional indicator symbol letter h
 🇭🇰| flag: hong kong sar china # emoji
-🇭🇲| flag: heard & mcdonald islands # emoji
+🇭🇲| flag: heard island & mcdonald islands # emoji
 🇭🇳| flag: honduras # emoji
 🇭🇷| flag: croatia # emoji
 🇭🇹| flag: haiti # emoji
@@ -35331,7 +36030,7 @@ z| latin small letter z
 🇸🇩| flag: sudan # emoji
 🇸🇪| flag: sweden # emoji
 🇸🇬| flag: singapore # emoji
-🇸🇭| flag: st. helena # emoji
+🇸🇭| flag: st. helena, ascension & tristan da cunha # emoji
 🇸🇮| flag: slovenia # emoji
 🇸🇯| flag: svalbard & jan mayen # emoji
 🇸🇰| flag: slovakia # emoji
@@ -35350,7 +36049,7 @@ z| latin small letter z
 🇹🇦| flag: tristan da cunha # emoji
 🇹🇨| flag: turks & caicos islands # emoji
 🇹🇩| flag: chad # emoji
-🇹🇫| flag: french southern territories # emoji
+🇹🇫| flag: french southern and antarctic lands # emoji
 🇹🇬| flag: togo # emoji
 🇹🇭| flag: thailand # emoji
 🇹🇯| flag: tajikistan # emoji
@@ -37798,6 +38497,7 @@ z| latin small letter z
 🛖| hut # emoji
 🛗| elevator # emoji
 🛘| landslide # emoji
+🛙| lighthouse # emoji
 🛜| wireless # emoji
 🛝| playground slide # emoji
 🛞| wheel # emoji
@@ -38046,6 +38746,8 @@ z| latin small letter z
 🟗| circled square
 🟘| negative circled square
 🟙| nine pointed white star
+🟚| black circle with white vertical bar
+🟛| bullet in double circle
 🟠| large orange circle # emoji
 🟡| large yellow circle # emoji
 🟢| large green circle # emoji
@@ -38059,6 +38761,21 @@ z| latin small letter z
 🟪| large purple square # emoji
 🟫| large brown square # emoji
 🟰| heavy equals sign # emoji
+🟱| circle with double vertical and horizontal line
+🟲| double circle with double horizontal line
+🟳| circled bottom right oblique half black circle
+🟴| left half white circle
+🟵| right half white circle
+🟶| transparent cube
+🟷| white cube
+🟸| horizontal double white small square
+🟹| vertical double white small square
+🟺| white square with bottom half bisected
+🟻| white square with top half bisected
+🟼| white square with horizontal and vertical bisecting lines
+🟽| lower left flattened right triangle
+🟾| lower right flattened right triangle
+🟿| rhombus
 🠀| leftwards arrow with small triangle arrowhead
 🠁| upwards arrow with small triangle arrowhead
 🠂| rightwards arrow with small triangle arrowhead
@@ -39412,6 +40129,9 @@ z| latin small letter z
 🪈| flute # emoji
 🪉| harp # emoji
 🪊| trombone # emoji
+🪋| meteor # emoji
+🪌| eraser # emoji
+🪍| net with handle # emoji
 🪎| treasure chest # emoji
 🪏| shovel # emoji
 🪐| ringed planet # emoji
@@ -39485,6 +40205,7 @@ z| latin small letter z
 🫅🏿| person with crown: dark skin tone # emoji
 🫆| fingerprint # emoji
 🫈| hairy creature # emoji
+🫌| monarch butterfly # emoji
 🫍| orca # emoji
 🫎| moose # emoji
 🫏| donkey # emoji
@@ -39501,6 +40222,7 @@ z| latin small letter z
 🫚| ginger root # emoji
 🫛| pea pod # emoji
 🫜| root vegetable # emoji
+🫝| pickle # emoji
 🫟| splatter # emoji
 🫠| melting face # emoji
 🫡| saluting face # emoji
@@ -39513,6 +40235,7 @@ z| latin small letter z
 🫨| shaking face # emoji
 🫩| face with bags under eyes # emoji
 🫪| distorted face # emoji
+🫫| cracking face # emoji
 🫯| fight cloud # emoji
 🫰| hand with index finger and thumb crossed # emoji
 🫰🏻| hand with index finger and thumb crossed: light skin tone # emoji
@@ -39588,6 +40311,18 @@ z| latin small letter z
 🫸🏽| rightwards pushing hand: medium skin tone # emoji
 🫸🏾| rightwards pushing hand: medium-dark skin tone # emoji
 🫸🏿| rightwards pushing hand: dark skin tone # emoji
+🫹| leftwards thumb sign # emoji
+🫹🏻| leftwards thumb sign: light skin tone # emoji
+🫹🏼| leftwards thumb sign: medium-light skin tone # emoji
+🫹🏽| leftwards thumb sign: medium skin tone # emoji
+🫹🏾| leftwards thumb sign: medium-dark skin tone # emoji
+🫹🏿| leftwards thumb sign: dark skin tone # emoji
+🫺| rightwards thumb sign # emoji
+🫺🏻| rightwards thumb sign: light skin tone # emoji
+🫺🏼| rightwards thumb sign: medium-light skin tone # emoji
+🫺🏽| rightwards thumb sign: medium skin tone # emoji
+🫺🏾| rightwards thumb sign: medium-dark skin tone # emoji
+🫺🏿| rightwards thumb sign: dark skin tone # emoji
 🬀| block sextant-1
 🬁| block sextant-2
 🬂| block sextant-12
