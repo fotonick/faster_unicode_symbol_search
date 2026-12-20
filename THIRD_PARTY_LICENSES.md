@@ -22,9 +22,7 @@ The `fuss` executable also includes these, under the MIT license below:
 - [memchr](https://github.com/BurntSushi/memchr), Copyright (c) 2015 Andrew Gallant
 - [The Rust standard library](https://github.com/rust-lang/rust), Copyright (c) The Rust Project Contributors
 - [serde](https://github.com/serde-rs/serde) and [serde_json](https://github.com/serde-rs/json), by Erick Tryzelaar and David Tolnay
-- [unicode-segmentation](https://github.com/unicode-rs/unicode-segmentation), Copyright (c) 2015 The Rust Project Developers
-
-and [ryu](https://github.com/dtolnay/ryu), by David Tolnay, under the [Boost Software License 1.0](https://www.boost.org/LICENSE_1_0.txt).
+- [zmij](https://github.com/dtolnay/zmij), by David Tolnay
 
 ```
 Permission is hereby granted, free of charge, to any person obtaining a copy

@@ -1,12 +1,11 @@
 #![forbid(unsafe_code)]
 
-use reqwest::blocking::Client;
 use serde_json::Value;
 use std::collections::BTreeMap;
 use std::fs::File;
 use std::io::Write;
 use std::path::Path;
-use std::process;
+use std::process::{self, Command, Stdio};
 
 const UNICODE_DATA_URL: &str = "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt";
 const EMOJI_TEST_URL: &str = "https://www.unicode.org/Public/emoji/latest/emoji-test.txt";
@@ -14,11 +13,7 @@ const ENTITIES_URL: &str = "https://html.spec.whatwg.org/entities.json";
 const OUTPUT_FILE: &str = "src/symbols.txt";
 const DATA_DIR: &str = "data";
 
-fn fetch_or_cache(
-    client: &Client,
-    url: &str,
-    filename: &str,
-) -> Result<String, Box<dyn std::error::Error>> {
+fn fetch_or_cache(url: &str, filename: &str) -> Result<String, Box<dyn std::error::Error>> {
     let cache_path = Path::new(DATA_DIR).join(filename);
 
     if cache_path.exists() {
@@ -27,8 +22,16 @@ fn fetch_or_cache(
     }
 
     println!("Fetching {}...", url);
-    let response = client.get(url).header("User-Agent", "fuss/0.1").send()?;
-    let text = response.text()?;
+    // macOS includes curl, so we don't need an HTTP library and its many dependencies
+    let output = Command::new("curl")
+        .args(&["--fail", "--silent", "--show-error", "--location"])
+        .args(&["--user-agent", "fuss/0.1", url])
+        .stderr(Stdio::inherit())
+        .output()?;
+    if !output.status.success() {
+        return Err(format!("Could not fetch {}", url).into());
+    }
+    let text = String::from_utf8(output.stdout)?;
 
     std::fs::write(&cache_path, &text)?;
     println!("Cached to {}", cache_path.display());
@@ -46,12 +49,10 @@ fn main() {
 fn run() -> Result<(), Box<dyn std::error::Error>> {
     std::fs::create_dir_all(DATA_DIR)?;
 
-    let client = Client::new();
-
     // 1. Load Unicode Data
     let mut unicode_db: BTreeMap<String, SymbolEntry> = BTreeMap::new();
 
-    let unicode_data = fetch_or_cache(&client, UNICODE_DATA_URL, "UnicodeData.txt")?;
+    let unicode_data = fetch_or_cache(UNICODE_DATA_URL, "UnicodeData.txt")?;
     for line in unicode_data.lines() {
         if line.is_empty() || line.starts_with('#') {
             continue;
@@ -98,7 +99,7 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     }
 
     // 2. Load Emojis (including sequences)
-    let emoji_data = fetch_or_cache(&client, EMOJI_TEST_URL, "emoji-test.txt")?;
+    let emoji_data = fetch_or_cache(EMOJI_TEST_URL, "emoji-test.txt")?;
     for line in emoji_data.lines() {
         if !line.contains(';') || !line.contains('#') {
             continue;
@@ -191,7 +192,7 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     }
 
     // 3. Load HTML Entities as aliases
-    let entities_data = fetch_or_cache(&client, ENTITIES_URL, "entities.json")?;
+    let entities_data = fetch_or_cache(ENTITIES_URL, "entities.json")?;
     let entities: Value = serde_json::from_str(&entities_data)?;
 
     if let Some(entities_obj) = entities.as_object() {
