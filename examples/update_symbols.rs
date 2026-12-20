@@ -1,3 +1,7 @@
+//! Regenerates src/symbols.txt: cargo run --example update_symbols
+//!
+//! This is an example, rather than a binary, so that only it depends on an HTTP library.
+
 #![forbid(unsafe_code)]
 
 use serde_json::Value;
@@ -5,7 +9,7 @@ use std::collections::BTreeMap;
 use std::fs::File;
 use std::io::Write;
 use std::path::Path;
-use std::process::{self, Command, Stdio};
+use std::process;
 
 const UNICODE_DATA_URL: &str = "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt";
 const EMOJI_TEST_URL: &str = "https://www.unicode.org/Public/emoji/latest/emoji-test.txt";
@@ -22,16 +26,11 @@ fn fetch_or_cache(url: &str, filename: &str) -> Result<String, Box<dyn std::erro
     }
 
     println!("Fetching {}...", url);
-    // macOS includes curl, so we don't need an HTTP library and its many dependencies
-    let output = Command::new("curl")
-        .args(&["--fail", "--silent", "--show-error", "--location"])
-        .args(&["--user-agent", "fuss/0.1", url])
-        .stderr(Stdio::inherit())
-        .output()?;
-    if !output.status.success() {
-        return Err(format!("Could not fetch {}", url).into());
-    }
-    let text = String::from_utf8(output.stdout)?;
+    let text = ureq::get(url)
+        .header("User-Agent", "fuss/0.1")
+        .call()?
+        .body_mut()
+        .read_to_string()?;
 
     std::fs::write(&cache_path, &text)?;
     println!("Cached to {}", cache_path.display());
