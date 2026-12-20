@@ -1,6 +1,6 @@
 //! The format of symbols.txt, which has one symbol per line, sorted by symbol:
 //!
-//! `symbol| name| alias alias # emoji`
+//! `symbol| name| alias, alias # emoji`
 //!
 //! Aliases and the emoji marker are optional.
 
@@ -22,8 +22,9 @@ impl<'a> Symbol<'a> {
         self.name_and_aliases().0
     }
 
-    pub fn aliases(&self) -> &'a str {
-        self.name_and_aliases().1
+    pub fn aliases(&self) -> impl Iterator<Item = &'a str> {
+        let aliases = self.name_and_aliases().1;
+        aliases.split(", ").filter(|alias| !alias.is_empty())
     }
 
     fn name_and_aliases(&self) -> (&'a str, &'a str) {
@@ -39,16 +40,25 @@ mod tests {
     #[test]
     fn parses_lines() {
         for (line, symbol, name, aliases) in [
-            ("ƍ| turned delta\n", "ƍ", "turned delta", ""),
-            ("→| arrow| rarr srarr", "→", "arrow", "rarr srarr"),
-            ("❤️| red heart| heart # emoji", "❤️", "red heart", "heart"),
+            ("ƍ| turned delta\n", "ƍ", "turned delta", vec![]),
+            ("→| arrow| rarr, srarr", "→", "arrow", vec!["rarr", "srarr"]),
+            (
+                "❤️| red heart| black heart # emoji",
+                "❤️",
+                "red heart",
+                vec!["black heart"],
+            ),
             // The symbol or name can contain our delimiters
-            ("|| vertical line| vert", "|", "vertical line", "vert"),
-            ("#️⃣| keycap: # # emoji", "#️⃣", "keycap: #", ""),
+            ("|| vertical line| vert", "|", "vertical line", vec!["vert"]),
+            ("#️⃣| keycap: # # emoji", "#️⃣", "keycap: #", vec![]),
         ] {
             let parsed = Symbol::parse(line).unwrap();
             assert_eq!(
-                (parsed.symbol, parsed.name(), parsed.aliases()),
+                (
+                    parsed.symbol,
+                    parsed.name(),
+                    parsed.aliases().collect::<Vec<_>>()
+                ),
                 (symbol, name, aliases)
             );
         }

@@ -1,14 +1,14 @@
  | space
 !| exclamation mark| excl
-"| quotation mark| QUOT quot
+"| quotation mark| QUOT, quot
 #| number sign| num
 $| dollar sign| dollar
 %| percent sign| percnt
-&| ampersand| AMP amp
+&| ampersand| AMP, amp
 '| apostrophe| apos
 (| left parenthesis| lpar
 )| right parenthesis| rpar
-*| asterisk| ast midast
+*| asterisk| ast, midast
 *️⃣| keycap: * # emoji
 +| plus sign| plus
 ,| comma| comma
@@ -37,9 +37,9 @@ $| dollar sign| dollar
 9️⃣| keycap: 9 # emoji
 :| colon| colon
 ;| semicolon| semi
-<| less-than sign| LT lt nvlt
-=| equals sign| bne equals
->| greater-than sign| GT gt nvgt
+<| less-than sign| LT, lt, nvlt
+=| equals sign| bne, equals
+>| greater-than sign| GT, gt, nvgt
 ?| question mark| quest
 @| commercial at| commat
 A| latin capital letter a
@@ -68,12 +68,12 @@ W| latin capital letter w
 X| latin capital letter x
 Y| latin capital letter y
 Z| latin capital letter z
-[| left square bracket| lbrack lsqb
+[| left square bracket| lbrack, lsqb
 \| reverse solidus| bsol
-]| right square bracket| rbrack rsqb
+]| right square bracket| rbrack, rsqb
 ^| circumflex accent| Hat
-_| low line| UnderBar lowbar
-`| grave accent| DiacriticalGrave grave
+_| low line| UnderBar, lowbar
+`| grave accent| DiacriticalGrave, grave
 a| latin small letter a
 b| latin small letter b
 c| latin small letter c
@@ -100,11 +100,11 @@ w| latin small letter w
 x| latin small letter x
 y| latin small letter y
 z| latin small letter z
-{| left curly bracket| lbrace lcub
-|| vertical line| VerticalLine verbar vert
-}| right curly bracket| rbrace rcub
+{| left curly bracket| lbrace, lcub
+|| vertical line| VerticalLine, verbar, vert
+}| right curly bracket| rbrace, rcub
 ~| tilde
- | no-break space| NonBreakingSpace nbsp
+ | no-break space| NonBreakingSpace, nbsp
 ¡| inverted exclamation mark| iexcl
 ¢| cent sign| cent
 £| pound sign| pound
@@ -112,28 +112,28 @@ z| latin small letter z
 ¥| yen sign| yen
 ¦| broken bar| brvbar
 §| section sign| sect
-¨| diaeresis| Dot DoubleDot die uml
+¨| diaeresis| Dot, DoubleDot, die, uml
 ©️| copyright| copyright sign # emoji
 ª| feminine ordinal indicator| ordf
 «| left-pointing double angle quotation mark| laquo
 ¬| not sign| not
 ­| soft hyphen| shy
 ®️| registered| registered sign # emoji
-¯| macron| macr strns
+¯| macron| macr, strns
 °| degree sign| deg
-±| plus-minus sign| PlusMinus plusmn pm
+±| plus-minus sign| PlusMinus, plusmn, pm
 ²| superscript two| sup2
 ³| superscript three| sup3
-´| acute accent| DiacriticalAcute acute
+´| acute accent| DiacriticalAcute, acute
 µ| micro sign| micro
 ¶| pilcrow sign| para
-·| middle dot| CenterDot centerdot middot
-¸| cedilla| Cedilla cedil
+·| middle dot| CenterDot, centerdot, middot
+¸| cedilla| Cedilla, cedil
 ¹| superscript one| sup1
 º| masculine ordinal indicator| ordm
 »| right-pointing double angle quotation mark| raquo
 ¼| vulgar fraction one quarter| frac14
-½| vulgar fraction one half| frac12 half
+½| vulgar fraction one half| frac12, half
 ¾| vulgar fraction three quarters| frac34
 ¿| inverted question mark| iquest
 À| latin capital letter a with grave| Agrave
@@ -141,7 +141,7 @@ z| latin small letter z
 Â| latin capital letter a with circumflex| Acirc
 Ã| latin capital letter a with tilde| Atilde
 Ä| latin capital letter a with diaeresis| Auml
-Å| latin capital letter a with ring above| Aring angst
+Å| latin capital letter a with ring above| Aring, angst
 Æ| latin capital letter ae| AElig
 Ç| latin capital letter c with cedilla| Ccedil
 È| latin capital letter e with grave| Egrave
@@ -191,7 +191,7 @@ z| latin small letter z
 ô| latin small letter o with circumflex| ocirc
 õ| latin small letter o with tilde| otilde
 ö| latin small letter o with diaeresis| ouml
-÷| division sign| div divide
+÷| division sign| div, divide
 ø| latin small letter o with stroke| oslash
 ù| latin small letter u with grave| ugrave
 ú| latin small letter u with acute| uacute
@@ -249,7 +249,7 @@ z| latin small letter z
 Į| latin capital letter i with ogonek| Iogon
 į| latin small letter i with ogonek| iogon
 İ| latin capital letter i with dot above| Idot
-ı| latin small letter dotless i| imath inodot
+ı| latin small letter dotless i| imath, inodot
 Ĳ| latin capital ligature ij| IJlig
 ĳ| latin small ligature ij| ijlig
 Ĵ| latin capital letter j with circumflex| Jcirc
@@ -655,7 +655,7 @@ z| latin small letter z
 ˄| modifier letter up arrowhead
 ˅| modifier letter down arrowhead
 ˆ| modifier letter circumflex accent| circ
-ˇ| caron| Hacek caron
+ˇ| caron| Hacek, caron
 ˈ| modifier letter vertical line
 ˉ| modifier letter macron
 ˊ| modifier letter acute accent
@@ -672,12 +672,12 @@ z| latin small letter z
 ˕| modifier letter down tack
 ˖| modifier letter plus sign
 ˗| modifier letter minus sign
-˘| breve| Breve breve
-˙| dot above| DiacriticalDot dot
+˘| breve| Breve, breve
+˙| dot above| DiacriticalDot, dot
 ˚| ring above| ring
 ˛| ogonek| ogon
-˜| small tilde| DiacriticalTilde tilde
-˝| double acute accent| DiacriticalDoubleAcute dblac
+˜| small tilde| DiacriticalTilde, tilde
+˝| double acute accent| DiacriticalDoubleAcute, dblac
 ˞| modifier letter rhotic hook
 ˟| modifier letter cross accent
 ˠ| modifier letter small gamma
@@ -760,7 +760,7 @@ z| latin small letter z
 Φ| greek capital letter phi| Phi
 Χ| greek capital letter chi| Chi
 Ψ| greek capital letter psi| Psi
-Ω| greek capital letter omega| Omega ohm
+Ω| greek capital letter omega| Omega, ohm
 Ϊ| greek capital letter iota with dialytika
 Ϋ| greek capital letter upsilon with dialytika
 ά| greek small letter alpha with tonos
@@ -772,7 +772,7 @@ z| latin small letter z
 β| greek small letter beta| beta
 γ| greek small letter gamma| gamma
 δ| greek small letter delta| delta
-ε| greek small letter epsilon| epsi epsilon
+ε| greek small letter epsilon| epsi, epsilon
 ζ| greek small letter zeta| zeta
 η| greek small letter eta| eta
 θ| greek small letter theta| theta
@@ -785,10 +785,10 @@ z| latin small letter z
 ο| greek small letter omicron| omicron
 π| greek small letter pi| pi
 ρ| greek small letter rho| rho
-ς| greek small letter final sigma| sigmaf sigmav varsigma
+ς| greek small letter final sigma| sigmaf, sigmav, varsigma
 σ| greek small letter sigma| sigma
 τ| greek small letter tau| tau
-υ| greek small letter upsilon| upsi upsilon
+υ| greek small letter upsilon| upsi, upsilon
 φ| greek small letter phi| phi
 χ| greek small letter chi| chi
 ψ| greek small letter psi| psi
@@ -800,19 +800,19 @@ z| latin small letter z
 ώ| greek small letter omega with tonos
 Ϗ| greek capital kai symbol
 ϐ| greek beta symbol
-ϑ| greek theta symbol| thetasym thetav vartheta
-ϒ| greek upsilon with hook symbol| Upsi upsih
+ϑ| greek theta symbol| thetasym, thetav, vartheta
+ϒ| greek upsilon with hook symbol| Upsi, upsih
 ϓ| greek upsilon with acute and hook symbol
 ϔ| greek upsilon with diaeresis and hook symbol
-ϕ| greek phi symbol| phiv straightphi varphi
-ϖ| greek pi symbol| piv varpi
+ϕ| greek phi symbol| phiv, straightphi, varphi
+ϖ| greek pi symbol| piv, varpi
 ϗ| greek kai symbol
 Ϙ| greek letter archaic koppa
 ϙ| greek small letter archaic koppa
 Ϛ| greek letter stigma
 ϛ| greek small letter stigma
 Ϝ| greek letter digamma| Gammad
-ϝ| greek small letter digamma| digamma gammad
+ϝ| greek small letter digamma| digamma, gammad
 Ϟ| greek letter koppa
 ϟ| greek small letter koppa
 Ϡ| greek letter sampi
@@ -831,13 +831,13 @@ z| latin small letter z
 ϭ| coptic small letter shima
 Ϯ| coptic capital letter dei
 ϯ| coptic small letter dei
-ϰ| greek kappa symbol| kappav varkappa
-ϱ| greek rho symbol| rhov varrho
+ϰ| greek kappa symbol| kappav, varkappa
+ϱ| greek rho symbol| rhov, varrho
 ϲ| greek lunate sigma symbol
 ϳ| greek letter yot
 ϴ| greek capital theta symbol
-ϵ| greek lunate epsilon symbol| epsiv straightepsilon varepsilon
-϶| greek reversed lunate epsilon symbol| backepsilon bepsi
+ϵ| greek lunate epsilon symbol| epsiv, straightepsilon, varepsilon
+϶| greek reversed lunate epsilon symbol| backepsilon, bepsi
 Ϸ| greek capital letter sho
 ϸ| greek small letter sho
 Ϲ| greek capital lunate sigma symbol
@@ -6243,36 +6243,36 @@ z| latin small letter z
  | six-per-em space
  | figure space| numsp
  | punctuation space| puncsp
- | thin space| ThinSpace thinsp
- | hair space| VeryThinSpace hairsp
-​| zero width space| NegativeMediumSpace NegativeThickSpace NegativeThinSpace NegativeVeryThinSpace ZeroWidthSpace
+ | thin space| ThinSpace, thinsp
+ | hair space| VeryThinSpace, hairsp
+​| zero width space| NegativeMediumSpace, NegativeThickSpace, NegativeThinSpace, NegativeVeryThinSpace, ZeroWidthSpace
 ‌| zero width non-joiner| zwnj
 ‍| zero width joiner| zwj
 ‎| left-to-right mark| lrm
 ‏| right-to-left mark| rlm
-‐| hyphen| dash hyphen
+‐| hyphen| dash, hyphen
 ‑| non-breaking hyphen
 ‒| figure dash
 –| en dash| ndash
 —| em dash| mdash
 ―| horizontal bar| horbar
-‖| double vertical line| Verbar Vert
+‖| double vertical line| Verbar, Vert
 ‗| double low line
-‘| left single quotation mark| OpenCurlyQuote lsquo
-’| right single quotation mark| CloseCurlyQuote rsquo rsquor
-‚| single low-9 quotation mark| lsquor sbquo
+‘| left single quotation mark| OpenCurlyQuote, lsquo
+’| right single quotation mark| CloseCurlyQuote, rsquo, rsquor
+‚| single low-9 quotation mark| lsquor, sbquo
 ‛| single high-reversed-9 quotation mark
-“| left double quotation mark| OpenCurlyDoubleQuote ldquo
-”| right double quotation mark| CloseCurlyDoubleQuote rdquo rdquor
-„| double low-9 quotation mark| bdquo ldquor
+“| left double quotation mark| OpenCurlyDoubleQuote, ldquo
+”| right double quotation mark| CloseCurlyDoubleQuote, rdquo, rdquor
+„| double low-9 quotation mark| bdquo, ldquor
 ‟| double high-reversed-9 quotation mark
 †| dagger| dagger
-‡| double dagger| Dagger ddagger
-•| bullet| bull bullet
+‡| double dagger| Dagger, ddagger
+•| bullet| bull, bullet
 ‣| triangular bullet
 ․| one dot leader
 ‥| two dot leader| nldr
-…| horizontal ellipsis| hellip mldr
+…| horizontal ellipsis| hellip, mldr
 ‧| hyphenation point
  | line separator
  | paragraph separator
@@ -6287,7 +6287,7 @@ z| latin small letter z
 ′| prime| prime
 ″| double prime| Prime
 ‴| triple prime| tprime
-‵| reversed prime| backprime bprime
+‵| reversed prime| backprime, bprime
 ‶| reversed double prime
 ‷| reversed triple prime
 ‸| caret
@@ -6296,7 +6296,7 @@ z| latin small letter z
 ※| reference mark
 ‼️| double exclamation mark # emoji
 ‽| interrobang
-‾| overline| OverBar oline
+‾| overline| OverBar, oline
 ‿| undertie
 ⁀| character tie
 ⁁| caret insertion point| caret
@@ -6329,11 +6329,11 @@ z| latin small letter z
 ⁜| dotted cross
 ⁝| tricolon
 ⁞| vertical four dots
- | medium mathematical space| MediumSpace ThickSpace
+ | medium mathematical space| MediumSpace, ThickSpace
 ⁠| word joiner| NoBreak
-⁡| function application| ApplyFunction af
-⁢| invisible times| InvisibleTimes it
-⁣| invisible separator| InvisibleComma ic
+⁡| function application| ApplyFunction, af
+⁢| invisible times| InvisibleTimes, it
+⁣| invisible separator| InvisibleComma, ic
 ⁤| invisible plus
 ⁦| left-to-right isolate
 ⁧| right-to-left isolate
@@ -6430,7 +6430,7 @@ z| latin small letter z
 ⃄| omani rial sign
 ℀| account of
 ℁| addressed to the subject
-ℂ| double-struck capital c| Copf complexes
+ℂ| double-struck capital c| Copf, complexes
 ℃| degree celsius
 ℄| centre line symbol
 ℅| care of| incare
@@ -6439,49 +6439,49 @@ z| latin small letter z
 ℈| scruple
 ℉| degree fahrenheit
 ℊ| script small g| gscr
-ℋ| script capital h| HilbertSpace Hscr hamilt
-ℌ| black-letter capital h| Hfr Poincareplane
-ℍ| double-struck capital h| Hopf quaternions
+ℋ| script capital h| HilbertSpace, Hscr, hamilt
+ℌ| black-letter capital h| Hfr, Poincareplane
+ℍ| double-struck capital h| Hopf, quaternions
 ℎ| planck constant| planckh
-ℏ| planck constant over two pi| hbar hslash planck plankv
-ℐ| script capital i| Iscr imagline
-ℑ| black-letter capital i| Ifr Im image imagpart
-ℒ| script capital l| Laplacetrf Lscr lagran
+ℏ| planck constant over two pi| hbar, hslash, planck, plankv
+ℐ| script capital i| Iscr, imagline
+ℑ| black-letter capital i| Ifr, Im, image, imagpart
+ℒ| script capital l| Laplacetrf, Lscr, lagran
 ℓ| script small l| ell
 ℔| l b bar symbol
-ℕ| double-struck capital n| Nopf naturals
+ℕ| double-struck capital n| Nopf, naturals
 №| numero sign| numero
 ℗| sound recording copyright| copysr
-℘| script capital p| weierp wp
-ℙ| double-struck capital p| Popf primes
-ℚ| double-struck capital q| Qopf rationals
-ℛ| script capital r| Rscr realine
-ℜ| black-letter capital r| Re Rfr real realpart
-ℝ| double-struck capital r| Ropf reals
+℘| script capital p| weierp, wp
+ℙ| double-struck capital p| Popf, primes
+ℚ| double-struck capital q| Qopf, rationals
+ℛ| script capital r| Rscr, realine
+ℜ| black-letter capital r| Re, Rfr, real, realpart
+ℝ| double-struck capital r| Ropf, reals
 ℞| prescription take| rx
 ℟| response
 ℠| service mark
 ℡| telephone sign
 ™️| trade mark| trade mark sign # emoji
 ℣| versicle
-ℤ| double-struck capital z| Zopf integers
+ℤ| double-struck capital z| Zopf, integers
 ℥| ounce sign
 Ω| ohm sign
 ℧| inverted ohm sign| mho
-ℨ| black-letter capital z| Zfr zeetrf
+ℨ| black-letter capital z| Zfr, zeetrf
 ℩| turned greek small letter iota| iiota
 K| kelvin sign
 Å| angstrom sign
-ℬ| script capital b| Bernoullis Bscr bernou
-ℭ| black-letter capital c| Cayleys Cfr
+ℬ| script capital b| Bernoullis, Bscr, bernou
+ℭ| black-letter capital c| Cayleys, Cfr
 ℮| estimated symbol
 ℯ| script small e| escr
-ℰ| script capital e| Escr expectation
-ℱ| script capital f| Fouriertrf Fscr
+ℰ| script capital e| Escr, expectation
+ℱ| script capital f| Fouriertrf, Fscr
 Ⅎ| turned capital f
-ℳ| script capital m| Mellintrf Mscr phmmat
-ℴ| script small o| order orderof oscr
-ℵ| alef symbol| alefsym aleph
+ℳ| script capital m| Mellintrf, Mscr, phmmat
+ℴ| script small o| order, orderof, oscr
+ℵ| alef symbol| alefsym, aleph
 ℶ| bet symbol| beth
 ℷ| gimel symbol| gimel
 ℸ| dalet symbol| daleth
@@ -6497,10 +6497,10 @@ z| latin small letter z
 ⅂| turned sans-serif capital l
 ⅃| reversed sans-serif capital l
 ⅄| turned sans-serif capital y
-ⅅ| double-struck italic capital d| CapitalDifferentialD DD
-ⅆ| double-struck italic small d| DifferentialD dd
-ⅇ| double-struck italic small e| ExponentialE ee exponentiale
-ⅈ| double-struck italic small i| ImaginaryI ii
+ⅅ| double-struck italic capital d| CapitalDifferentialD, DD
+ⅆ| double-struck italic small d| DifferentialD, dd
+ⅇ| double-struck italic small e| ExponentialE, ee, exponentiale
+ⅈ| double-struck italic small i| ImaginaryI, ii
 ⅉ| double-struck italic small j
 ⅊| property line
 ⅋| turned ampersand
@@ -6568,82 +6568,82 @@ z| latin small letter z
 ↉| vulgar fraction zero thirds
 ↊| turned digit two
 ↋| turned digit three
-←| leftwards arrow| LeftArrow ShortLeftArrow larr leftarrow slarr
-↑| upwards arrow| ShortUpArrow UpArrow uarr uparrow
-→| rightwards arrow| RightArrow ShortRightArrow rarr rightarrow srarr
-↓| downwards arrow| DownArrow ShortDownArrow darr downarrow
+←| leftwards arrow| LeftArrow, ShortLeftArrow, larr, leftarrow, slarr
+↑| upwards arrow| ShortUpArrow, UpArrow, uarr, uparrow
+→| rightwards arrow| RightArrow, ShortRightArrow, rarr, rightarrow, srarr
+↓| downwards arrow| DownArrow, ShortDownArrow, darr, downarrow
 ↔️| left-right arrow| left right arrow # emoji
 ↕️| up-down arrow| up down arrow # emoji
 ↖️| up-left arrow| north west arrow # emoji
 ↗️| up-right arrow| north east arrow # emoji
 ↘️| down-right arrow| south east arrow # emoji
 ↙️| down-left arrow| south west arrow # emoji
-↚| leftwards arrow with stroke| nlarr nleftarrow
-↛| rightwards arrow with stroke| nrarr nrightarrow
+↚| leftwards arrow with stroke| nlarr, nleftarrow
+↛| rightwards arrow with stroke| nrarr, nrightarrow
 ↜| leftwards wave arrow
-↝| rightwards wave arrow| nrarrw rarrw rightsquigarrow
-↞| leftwards two headed arrow| Larr twoheadleftarrow
+↝| rightwards wave arrow| nrarrw, rarrw, rightsquigarrow
+↞| leftwards two headed arrow| Larr, twoheadleftarrow
 ↟| upwards two headed arrow| Uarr
-↠| rightwards two headed arrow| Rarr twoheadrightarrow
+↠| rightwards two headed arrow| Rarr, twoheadrightarrow
 ↡| downwards two headed arrow| Darr
-↢| leftwards arrow with tail| larrtl leftarrowtail
-↣| rightwards arrow with tail| rarrtl rightarrowtail
-↤| leftwards arrow from bar| LeftTeeArrow mapstoleft
-↥| upwards arrow from bar| UpTeeArrow mapstoup
-↦| rightwards arrow from bar| RightTeeArrow map mapsto
-↧| downwards arrow from bar| DownTeeArrow mapstodown
+↢| leftwards arrow with tail| larrtl, leftarrowtail
+↣| rightwards arrow with tail| rarrtl, rightarrowtail
+↤| leftwards arrow from bar| LeftTeeArrow, mapstoleft
+↥| upwards arrow from bar| UpTeeArrow, mapstoup
+↦| rightwards arrow from bar| RightTeeArrow, map, mapsto
+↧| downwards arrow from bar| DownTeeArrow, mapstodown
 ↨| up down arrow with base
 ↩️| right arrow curving left| leftwards arrow with hook # emoji
 ↪️| left arrow curving right| rightwards arrow with hook # emoji
-↫| leftwards arrow with loop| larrlp looparrowleft
-↬| rightwards arrow with loop| looparrowright rarrlp
-↭| left right wave arrow| harrw leftrightsquigarrow
-↮| left right arrow with stroke| nharr nleftrightarrow
+↫| leftwards arrow with loop| larrlp, looparrowleft
+↬| rightwards arrow with loop| looparrowright, rarrlp
+↭| left right wave arrow| harrw, leftrightsquigarrow
+↮| left right arrow with stroke| nharr, nleftrightarrow
 ↯| downwards zigzag arrow
-↰| upwards arrow with tip leftwards| Lsh lsh
-↱| upwards arrow with tip rightwards| Rsh rsh
+↰| upwards arrow with tip leftwards| Lsh, lsh
+↱| upwards arrow with tip rightwards| Rsh, rsh
 ↲| downwards arrow with tip leftwards| ldsh
 ↳| downwards arrow with tip rightwards| rdsh
 ↴| rightwards arrow with corner downwards
 ↵| downwards arrow with corner leftwards| crarr
-↶| anticlockwise top semicircle arrow| cularr curvearrowleft
-↷| clockwise top semicircle arrow| curarr curvearrowright
+↶| anticlockwise top semicircle arrow| cularr, curvearrowleft
+↷| clockwise top semicircle arrow| curarr, curvearrowright
 ↸| north west arrow to long bar
 ↹| leftwards arrow to bar over rightwards arrow to bar
-↺| anticlockwise open circle arrow| circlearrowleft olarr
-↻| clockwise open circle arrow| circlearrowright orarr
-↼| leftwards harpoon with barb upwards| LeftVector leftharpoonup lharu
-↽| leftwards harpoon with barb downwards| DownLeftVector leftharpoondown lhard
-↾| upwards harpoon with barb rightwards| RightUpVector uharr upharpoonright
-↿| upwards harpoon with barb leftwards| LeftUpVector uharl upharpoonleft
-⇀| rightwards harpoon with barb upwards| RightVector rharu rightharpoonup
-⇁| rightwards harpoon with barb downwards| DownRightVector rhard rightharpoondown
-⇂| downwards harpoon with barb rightwards| RightDownVector dharr downharpoonright
-⇃| downwards harpoon with barb leftwards| LeftDownVector dharl downharpoonleft
-⇄| rightwards arrow over leftwards arrow| RightArrowLeftArrow rightleftarrows rlarr
-⇅| upwards arrow leftwards of downwards arrow| UpArrowDownArrow udarr
-⇆| leftwards arrow over rightwards arrow| LeftArrowRightArrow leftrightarrows lrarr
-⇇| leftwards paired arrows| leftleftarrows llarr
-⇈| upwards paired arrows| upuparrows uuarr
-⇉| rightwards paired arrows| rightrightarrows rrarr
-⇊| downwards paired arrows| ddarr downdownarrows
-⇋| leftwards harpoon over rightwards harpoon| ReverseEquilibrium leftrightharpoons lrhar
-⇌| rightwards harpoon over leftwards harpoon| Equilibrium rightleftharpoons rlhar
-⇍| leftwards double arrow with stroke| nLeftarrow nlArr
-⇎| left right double arrow with stroke| nLeftrightarrow nhArr
-⇏| rightwards double arrow with stroke| nRightarrow nrArr
-⇐| leftwards double arrow| DoubleLeftArrow Leftarrow lArr
-⇑| upwards double arrow| DoubleUpArrow Uparrow uArr
-⇒| rightwards double arrow| DoubleRightArrow Implies Rightarrow rArr
-⇓| downwards double arrow| DoubleDownArrow Downarrow dArr
-⇔| left right double arrow| DoubleLeftRightArrow Leftrightarrow hArr iff
-⇕| up down double arrow| DoubleUpDownArrow Updownarrow vArr
+↺| anticlockwise open circle arrow| circlearrowleft, olarr
+↻| clockwise open circle arrow| circlearrowright, orarr
+↼| leftwards harpoon with barb upwards| LeftVector, leftharpoonup, lharu
+↽| leftwards harpoon with barb downwards| DownLeftVector, leftharpoondown, lhard
+↾| upwards harpoon with barb rightwards| RightUpVector, uharr, upharpoonright
+↿| upwards harpoon with barb leftwards| LeftUpVector, uharl, upharpoonleft
+⇀| rightwards harpoon with barb upwards| RightVector, rharu, rightharpoonup
+⇁| rightwards harpoon with barb downwards| DownRightVector, rhard, rightharpoondown
+⇂| downwards harpoon with barb rightwards| RightDownVector, dharr, downharpoonright
+⇃| downwards harpoon with barb leftwards| LeftDownVector, dharl, downharpoonleft
+⇄| rightwards arrow over leftwards arrow| RightArrowLeftArrow, rightleftarrows, rlarr
+⇅| upwards arrow leftwards of downwards arrow| UpArrowDownArrow, udarr
+⇆| leftwards arrow over rightwards arrow| LeftArrowRightArrow, leftrightarrows, lrarr
+⇇| leftwards paired arrows| leftleftarrows, llarr
+⇈| upwards paired arrows| upuparrows, uuarr
+⇉| rightwards paired arrows| rightrightarrows, rrarr
+⇊| downwards paired arrows| ddarr, downdownarrows
+⇋| leftwards harpoon over rightwards harpoon| ReverseEquilibrium, leftrightharpoons, lrhar
+⇌| rightwards harpoon over leftwards harpoon| Equilibrium, rightleftharpoons, rlhar
+⇍| leftwards double arrow with stroke| nLeftarrow, nlArr
+⇎| left right double arrow with stroke| nLeftrightarrow, nhArr
+⇏| rightwards double arrow with stroke| nRightarrow, nrArr
+⇐| leftwards double arrow| DoubleLeftArrow, Leftarrow, lArr
+⇑| upwards double arrow| DoubleUpArrow, Uparrow, uArr
+⇒| rightwards double arrow| DoubleRightArrow, Implies, Rightarrow, rArr
+⇓| downwards double arrow| DoubleDownArrow, Downarrow, dArr
+⇔| left right double arrow| DoubleLeftRightArrow, Leftrightarrow, hArr, iff
+⇕| up down double arrow| DoubleUpDownArrow, Updownarrow, vArr
 ⇖| north west double arrow| nwArr
 ⇗| north east double arrow| neArr
 ⇘| south east double arrow| seArr
 ⇙| south west double arrow| swArr
-⇚| leftwards triple arrow| Lleftarrow lAarr
-⇛| rightwards triple arrow| Rrightarrow rAarr
+⇚| leftwards triple arrow| Lleftarrow, lAarr
+⇛| rightwards triple arrow| Rrightarrow, rAarr
 ⇜| leftwards squiggle arrow
 ⇝| rightwards squiggle arrow| zigrarr
 ⇞| upwards arrow with double stroke
@@ -6652,8 +6652,8 @@ z| latin small letter z
 ⇡| upwards dashed arrow
 ⇢| rightwards dashed arrow
 ⇣| downwards dashed arrow
-⇤| leftwards arrow to bar| LeftArrowBar larrb
-⇥| rightwards arrow to bar| RightArrowBar rarrb
+⇤| leftwards arrow to bar| LeftArrowBar, larrb
+⇥| rightwards arrow to bar| RightArrowBar, rarrb
 ⇦| leftwards white arrow
 ⇧| upwards white arrow
 ⇨| rightwards white arrow
@@ -6669,7 +6669,7 @@ z| latin small letter z
 ⇲| south east arrow to corner
 ⇳| up down white arrow
 ⇴| right arrow with small circle
-⇵| downwards arrow leftwards of upwards arrow| DownArrowUpArrow duarr
+⇵| downwards arrow leftwards of upwards arrow| DownArrowUpArrow, duarr
 ⇶| three rightwards arrows
 ⇷| leftwards arrow with vertical stroke
 ⇸| rightwards arrow with vertical stroke
@@ -6680,175 +6680,175 @@ z| latin small letter z
 ⇽| leftwards open-headed arrow| loarr
 ⇾| rightwards open-headed arrow| roarr
 ⇿| left right open-headed arrow| hoarr
-∀| for all| ForAll forall
-∁| complement| comp complement
-∂| partial differential| PartialD npart part
-∃| there exists| Exists exist
-∄| there does not exist| NotExists nexist nexists
-∅| empty set| empty emptyset emptyv varnothing
+∀| for all| ForAll, forall
+∁| complement| comp, complement
+∂| partial differential| PartialD, npart, part
+∃| there exists| Exists, exist
+∄| there does not exist| NotExists, nexist, nexists
+∅| empty set| empty, emptyset, emptyv, varnothing
 ∆| increment
-∇| nabla| Del nabla
-∈| element of| Element in isin isinv
-∉| not an element of| NotElement notin notinva
+∇| nabla| Del, nabla
+∈| element of| Element, in, isin, isinv
+∉| not an element of| NotElement, notin, notinva
 ∊| small element of
-∋| contains as member| ReverseElement SuchThat ni niv
-∌| does not contain as member| NotReverseElement notni notniva
+∋| contains as member| ReverseElement, SuchThat, ni, niv
+∌| does not contain as member| NotReverseElement, notni, notniva
 ∍| small contains as member
 ∎| end of proof
-∏| n-ary product| Product prod
-∐| n-ary coproduct| Coproduct coprod
-∑| n-ary summation| Sum sum
+∏| n-ary product| Product, prod
+∐| n-ary coproduct| Coproduct, coprod
+∑| n-ary summation| Sum, sum
 −| minus sign| minus
-∓| minus-or-plus sign| MinusPlus mnplus mp
-∔| dot plus| dotplus plusdo
+∓| minus-or-plus sign| MinusPlus, mnplus, mp
+∔| dot plus| dotplus, plusdo
 ∕| division slash
-∖| set minus| Backslash setminus setmn smallsetminus ssetmn
+∖| set minus| Backslash, setminus, setmn, smallsetminus, ssetmn
 ∗| asterisk operator| lowast
-∘| ring operator| SmallCircle compfn
+∘| ring operator| SmallCircle, compfn
 ∙| bullet operator
-√| square root| Sqrt radic
+√| square root| Sqrt, radic
 ∛| cube root
 ∜| fourth root
-∝| proportional to| Proportional prop propto varpropto vprop
+∝| proportional to| Proportional, prop, propto, varpropto, vprop
 ∞| infinity| infin
 ∟| right angle| angrt
-∠| angle| ang angle nang
-∡| measured angle| angmsd measuredangle
+∠| angle| ang, angle, nang
+∡| measured angle| angmsd, measuredangle
 ∢| spherical angle| angsph
-∣| divides| VerticalBar mid shortmid smid
-∤| does not divide| NotVerticalBar nmid nshortmid nsmid
-∥| parallel to| DoubleVerticalBar par parallel shortparallel spar
-∦| not parallel to| NotDoubleVerticalBar npar nparallel nshortparallel nspar
-∧| logical and| and wedge
-∨| logical or| or vee
-∩| intersection| cap caps
-∪| union| cup cups
-∫| integral| Integral int
+∣| divides| VerticalBar, mid, shortmid, smid
+∤| does not divide| NotVerticalBar, nmid, nshortmid, nsmid
+∥| parallel to| DoubleVerticalBar, par, parallel, shortparallel, spar
+∦| not parallel to| NotDoubleVerticalBar, npar, nparallel, nshortparallel, nspar
+∧| logical and| and, wedge
+∨| logical or| or, vee
+∩| intersection| cap, caps
+∪| union| cup, cups
+∫| integral| Integral, int
 ∬| double integral| Int
-∭| triple integral| iiint tint
-∮| contour integral| ContourIntegral conint oint
-∯| surface integral| Conint DoubleContourIntegral
+∭| triple integral| iiint, tint
+∮| contour integral| ContourIntegral, conint, oint
+∯| surface integral| Conint, DoubleContourIntegral
 ∰| volume integral| Cconint
 ∱| clockwise integral| cwint
-∲| clockwise contour integral| ClockwiseContourIntegral cwconint
-∳| anticlockwise contour integral| CounterClockwiseContourIntegral awconint
-∴| therefore| Therefore there4 therefore
-∵| because| Because becaus because
+∲| clockwise contour integral| ClockwiseContourIntegral, cwconint
+∳| anticlockwise contour integral| CounterClockwiseContourIntegral, awconint
+∴| therefore| Therefore, there4, therefore
+∵| because| Because, becaus, because
 ∶| ratio| ratio
-∷| proportion| Colon Proportion
-∸| dot minus| dotminus minusd
+∷| proportion| Colon, Proportion
+∸| dot minus| dotminus, minusd
 ∹| excess
 ∺| geometric proportion| mDDot
 ∻| homothetic| homtht
-∼| tilde operator| Tilde nvsim sim thicksim thksim
-∽| reversed tilde| backsim bsim race
-∾| inverted lazy s| ac acE mstpos
+∼| tilde operator| Tilde, nvsim, sim, thicksim, thksim
+∽| reversed tilde| backsim, bsim, race
+∾| inverted lazy s| ac, acE, mstpos
 ∿| sine wave| acd
-≀| wreath product| VerticalTilde wr wreath
-≁| not tilde| NotTilde nsim
-≂| minus tilde| EqualTilde NotEqualTilde eqsim esim nesim
-≃| asymptotically equal to| TildeEqual sime simeq
-≄| not asymptotically equal to| NotTildeEqual nsime nsimeq
-≅| approximately equal to| TildeFullEqual cong
+≀| wreath product| VerticalTilde, wr, wreath
+≁| not tilde| NotTilde, nsim
+≂| minus tilde| EqualTilde, NotEqualTilde, eqsim, esim, nesim
+≃| asymptotically equal to| TildeEqual, sime, simeq
+≄| not asymptotically equal to| NotTildeEqual, nsime, nsimeq
+≅| approximately equal to| TildeFullEqual, cong
 ≆| approximately but not actually equal to| simne
-≇| neither approximately nor actually equal to| NotTildeFullEqual ncong
-≈| almost equal to| TildeTilde ap approx asymp thickapprox thkap
-≉| not almost equal to| NotTildeTilde nap napprox
-≊| almost equal or equal to| ape approxeq
-≋| triple tilde| apid napid
-≌| all equal to| backcong bcong
-≍| equivalent to| CupCap asympeq nvap
-≎| geometrically equivalent to| Bumpeq HumpDownHump NotHumpDownHump bump nbump
-≏| difference between| HumpEqual NotHumpEqual bumpe bumpeq nbumpe
-≐| approaches the limit| DotEqual doteq esdot nedot
-≑| geometrically equal to| doteqdot eDot
-≒| approximately equal to or the image of| efDot fallingdotseq
-≓| image of or approximately equal to| erDot risingdotseq
-≔| colon equals| Assign colone coloneq
-≕| equals colon| ecolon eqcolon
-≖| ring in equal to| ecir eqcirc
-≗| ring equal to| circeq cire
+≇| neither approximately nor actually equal to| NotTildeFullEqual, ncong
+≈| almost equal to| TildeTilde, ap, approx, asymp, thickapprox, thkap
+≉| not almost equal to| NotTildeTilde, nap, napprox
+≊| almost equal or equal to| ape, approxeq
+≋| triple tilde| apid, napid
+≌| all equal to| backcong, bcong
+≍| equivalent to| CupCap, asympeq, nvap
+≎| geometrically equivalent to| Bumpeq, HumpDownHump, NotHumpDownHump, bump, nbump
+≏| difference between| HumpEqual, NotHumpEqual, bumpe, bumpeq, nbumpe
+≐| approaches the limit| DotEqual, doteq, esdot, nedot
+≑| geometrically equal to| doteqdot, eDot
+≒| approximately equal to or the image of| efDot, fallingdotseq
+≓| image of or approximately equal to| erDot, risingdotseq
+≔| colon equals| Assign, colone, coloneq
+≕| equals colon| ecolon, eqcolon
+≖| ring in equal to| ecir, eqcirc
+≗| ring equal to| circeq, cire
 ≘| corresponds to
 ≙| estimates| wedgeq
 ≚| equiangular to| veeeq
 ≛| star equals
-≜| delta equal to| triangleq trie
+≜| delta equal to| triangleq, trie
 ≝| equal to by definition
 ≞| measured by
-≟| questioned equal to| equest questeq
-≠| not equal to| NotEqual ne
-≡| identical to| Congruent bnequiv equiv
-≢| not identical to| NotCongruent nequiv
+≟| questioned equal to| equest, questeq
+≠| not equal to| NotEqual, ne
+≡| identical to| Congruent, bnequiv, equiv
+≢| not identical to| NotCongruent, nequiv
 ≣| strictly equivalent to
-≤| less-than or equal to| le leq nvle
-≥| greater-than or equal to| GreaterEqual ge geq nvge
-≦| less-than over equal to| LessFullEqual lE leqq nlE nleqq
-≧| greater-than over equal to| GreaterFullEqual NotGreaterFullEqual gE geqq ngE ngeqq
-≨| less-than but not equal to| lnE lneqq lvertneqq lvnE
-≩| greater-than but not equal to| gnE gneqq gvertneqq gvnE
-≪| much less-than| Lt NestedLessLess NotLessLess ll nLt nLtv
-≫| much greater-than| Gt NestedGreaterGreater NotGreaterGreater gg nGt nGtv
-≬| between| between twixt
+≤| less-than or equal to| le, leq, nvle
+≥| greater-than or equal to| GreaterEqual, ge, geq, nvge
+≦| less-than over equal to| LessFullEqual, lE, leqq, nlE, nleqq
+≧| greater-than over equal to| GreaterFullEqual, NotGreaterFullEqual, gE, geqq, ngE, ngeqq
+≨| less-than but not equal to| lnE, lneqq, lvertneqq, lvnE
+≩| greater-than but not equal to| gnE, gneqq, gvertneqq, gvnE
+≪| much less-than| Lt, NestedLessLess, NotLessLess, ll, nLt, nLtv
+≫| much greater-than| Gt, NestedGreaterGreater, NotGreaterGreater, gg, nGt, nGtv
+≬| between| between, twixt
 ≭| not equivalent to| NotCupCap
-≮| not less-than| NotLess nless nlt
-≯| not greater-than| NotGreater ngt ngtr
-≰| neither less-than nor equal to| NotLessEqual nle nleq
-≱| neither greater-than nor equal to| NotGreaterEqual nge ngeq
-≲| less-than or equivalent to| LessTilde lesssim lsim
-≳| greater-than or equivalent to| GreaterTilde gsim gtrsim
-≴| neither less-than nor equivalent to| NotLessTilde nlsim
-≵| neither greater-than nor equivalent to| NotGreaterTilde ngsim
-≶| less-than or greater-than| LessGreater lessgtr lg
-≷| greater-than or less-than| GreaterLess gl gtrless
-≸| neither less-than nor greater-than| NotLessGreater ntlg
-≹| neither greater-than nor less-than| NotGreaterLess ntgl
-≺| precedes| Precedes pr prec
-≻| succeeds| Succeeds sc succ
-≼| precedes or equal to| PrecedesSlantEqual prcue preccurlyeq
-≽| succeeds or equal to| SucceedsSlantEqual sccue succcurlyeq
-≾| precedes or equivalent to| PrecedesTilde precsim prsim
-≿| succeeds or equivalent to| NotSucceedsTilde SucceedsTilde scsim succsim
-⊀| does not precede| NotPrecedes npr nprec
-⊁| does not succeed| NotSucceeds nsc nsucc
-⊂| subset of| NotSubset nsubset sub subset vnsub
-⊃| superset of| NotSuperset Superset nsupset sup supset vnsup
+≮| not less-than| NotLess, nless, nlt
+≯| not greater-than| NotGreater, ngt, ngtr
+≰| neither less-than nor equal to| NotLessEqual, nle, nleq
+≱| neither greater-than nor equal to| NotGreaterEqual, nge, ngeq
+≲| less-than or equivalent to| LessTilde, lesssim, lsim
+≳| greater-than or equivalent to| GreaterTilde, gsim, gtrsim
+≴| neither less-than nor equivalent to| NotLessTilde, nlsim
+≵| neither greater-than nor equivalent to| NotGreaterTilde, ngsim
+≶| less-than or greater-than| LessGreater, lessgtr, lg
+≷| greater-than or less-than| GreaterLess, gl, gtrless
+≸| neither less-than nor greater-than| NotLessGreater, ntlg
+≹| neither greater-than nor less-than| NotGreaterLess, ntgl
+≺| precedes| Precedes, pr, prec
+≻| succeeds| Succeeds, sc, succ
+≼| precedes or equal to| PrecedesSlantEqual, prcue, preccurlyeq
+≽| succeeds or equal to| SucceedsSlantEqual, sccue, succcurlyeq
+≾| precedes or equivalent to| PrecedesTilde, precsim, prsim
+≿| succeeds or equivalent to| NotSucceedsTilde, SucceedsTilde, scsim, succsim
+⊀| does not precede| NotPrecedes, npr, nprec
+⊁| does not succeed| NotSucceeds, nsc, nsucc
+⊂| subset of| NotSubset, nsubset, sub, subset, vnsub
+⊃| superset of| NotSuperset, Superset, nsupset, sup, supset, vnsup
 ⊄| not a subset of| nsub
 ⊅| not a superset of| nsup
-⊆| subset of or equal to| SubsetEqual sube subseteq
-⊇| superset of or equal to| SupersetEqual supe supseteq
-⊈| neither a subset of nor equal to| NotSubsetEqual nsube nsubseteq
-⊉| neither a superset of nor equal to| NotSupersetEqual nsupe nsupseteq
-⊊| subset of with not equal to| subne subsetneq varsubsetneq vsubne
-⊋| superset of with not equal to| supne supsetneq varsupsetneq vsupne
+⊆| subset of or equal to| SubsetEqual, sube, subseteq
+⊇| superset of or equal to| SupersetEqual, supe, supseteq
+⊈| neither a subset of nor equal to| NotSubsetEqual, nsube, nsubseteq
+⊉| neither a superset of nor equal to| NotSupersetEqual, nsupe, nsupseteq
+⊊| subset of with not equal to| subne, subsetneq, varsubsetneq, vsubne
+⊋| superset of with not equal to| supne, supsetneq, varsupsetneq, vsupne
 ⊌| multiset
 ⊍| multiset multiplication| cupdot
-⊎| multiset union| UnionPlus uplus
-⊏| square image of| NotSquareSubset SquareSubset sqsub sqsubset
-⊐| square original of| NotSquareSuperset SquareSuperset sqsup sqsupset
-⊑| square image of or equal to| SquareSubsetEqual sqsube sqsubseteq
-⊒| square original of or equal to| SquareSupersetEqual sqsupe sqsupseteq
-⊓| square cap| SquareIntersection sqcap sqcaps
-⊔| square cup| SquareUnion sqcup sqcups
-⊕| circled plus| CirclePlus oplus
-⊖| circled minus| CircleMinus ominus
-⊗| circled times| CircleTimes otimes
+⊎| multiset union| UnionPlus, uplus
+⊏| square image of| NotSquareSubset, SquareSubset, sqsub, sqsubset
+⊐| square original of| NotSquareSuperset, SquareSuperset, sqsup, sqsupset
+⊑| square image of or equal to| SquareSubsetEqual, sqsube, sqsubseteq
+⊒| square original of or equal to| SquareSupersetEqual, sqsupe, sqsupseteq
+⊓| square cap| SquareIntersection, sqcap, sqcaps
+⊔| square cup| SquareUnion, sqcup, sqcups
+⊕| circled plus| CirclePlus, oplus
+⊖| circled minus| CircleMinus, ominus
+⊗| circled times| CircleTimes, otimes
 ⊘| circled division slash| osol
-⊙| circled dot operator| CircleDot odot
-⊚| circled ring operator| circledcirc ocir
-⊛| circled asterisk operator| circledast oast
+⊙| circled dot operator| CircleDot, odot
+⊚| circled ring operator| circledcirc, ocir
+⊛| circled asterisk operator| circledast, oast
 ⊜| circled equals
-⊝| circled dash| circleddash odash
-⊞| squared plus| boxplus plusb
-⊟| squared minus| boxminus minusb
-⊠| squared times| boxtimes timesb
-⊡| squared dot operator| dotsquare sdotb
-⊢| right tack| RightTee vdash
-⊣| left tack| LeftTee dashv
-⊤| down tack| DownTee top
-⊥| up tack| UpTee bot bottom perp
+⊝| circled dash| circleddash, odash
+⊞| squared plus| boxplus, plusb
+⊟| squared minus| boxminus, minusb
+⊠| squared times| boxtimes, timesb
+⊡| squared dot operator| dotsquare, sdotb
+⊢| right tack| RightTee, vdash
+⊣| left tack| LeftTee, dashv
+⊤| down tack| DownTee, top
+⊥| up tack| UpTee, bot, bottom, perp
 ⊦| assertion
 ⊧| models| models
-⊨| true| DoubleRightTee vDash
+⊨| true| DoubleRightTee, vDash
 ⊩| forces| Vdash
 ⊪| triple vertical bar right turnstile| Vvdash
 ⊫| double vertical bar double right turnstile| VDash
@@ -6858,66 +6858,66 @@ z| latin small letter z
 ⊯| negated double vertical bar double right turnstile| nVDash
 ⊰| precedes under relation| prurel
 ⊱| succeeds under relation
-⊲| normal subgroup of| LeftTriangle vartriangleleft vltri
-⊳| contains as normal subgroup| RightTriangle vartriangleright vrtri
-⊴| normal subgroup of or equal to| LeftTriangleEqual ltrie nvltrie trianglelefteq
-⊵| contains as normal subgroup or equal to| RightTriangleEqual nvrtrie rtrie trianglerighteq
+⊲| normal subgroup of| LeftTriangle, vartriangleleft, vltri
+⊳| contains as normal subgroup| RightTriangle, vartriangleright, vrtri
+⊴| normal subgroup of or equal to| LeftTriangleEqual, ltrie, nvltrie, trianglelefteq
+⊵| contains as normal subgroup or equal to| RightTriangleEqual, nvrtrie, rtrie, trianglerighteq
 ⊶| original of| origof
 ⊷| image of| imof
-⊸| multimap| multimap mumap
+⊸| multimap| multimap, mumap
 ⊹| hermitian conjugate matrix| hercon
-⊺| intercalate| intcal intercal
+⊺| intercalate| intcal, intercal
 ⊻| xor| veebar
 ⊼| nand
 ⊽| nor| barvee
 ⊾| right angle with arc| angrtvb
 ⊿| right triangle| lrtri
-⋀| n-ary logical and| Wedge bigwedge xwedge
-⋁| n-ary logical or| Vee bigvee xvee
-⋂| n-ary intersection| Intersection bigcap xcap
-⋃| n-ary union| Union bigcup xcup
-⋄| diamond operator| Diamond diam diamond
+⋀| n-ary logical and| Wedge, bigwedge, xwedge
+⋁| n-ary logical or| Vee, bigvee, xvee
+⋂| n-ary intersection| Intersection, bigcap, xcap
+⋃| n-ary union| Union, bigcup, xcup
+⋄| diamond operator| Diamond, diam, diamond
 ⋅| dot operator| sdot
-⋆| star operator| Star sstarf
-⋇| division times| divideontimes divonx
+⋆| star operator| Star, sstarf
+⋇| division times| divideontimes, divonx
 ⋈| bowtie| bowtie
 ⋉| left normal factor semidirect product| ltimes
 ⋊| right normal factor semidirect product| rtimes
-⋋| left semidirect product| leftthreetimes lthree
-⋌| right semidirect product| rightthreetimes rthree
-⋍| reversed tilde equals| backsimeq bsime
-⋎| curly logical or| curlyvee cuvee
-⋏| curly logical and| curlywedge cuwed
-⋐| double subset| Sub Subset
-⋑| double superset| Sup Supset
+⋋| left semidirect product| leftthreetimes, lthree
+⋌| right semidirect product| rightthreetimes, rthree
+⋍| reversed tilde equals| backsimeq, bsime
+⋎| curly logical or| curlyvee, cuvee
+⋏| curly logical and| curlywedge, cuwed
+⋐| double subset| Sub, Subset
+⋑| double superset| Sup, Supset
 ⋒| double intersection| Cap
 ⋓| double union| Cup
-⋔| pitchfork| fork pitchfork
+⋔| pitchfork| fork, pitchfork
 ⋕| equal and parallel to| epar
-⋖| less-than with dot| lessdot ltdot
-⋗| greater-than with dot| gtdot gtrdot
-⋘| very much less-than| Ll nLl
-⋙| very much greater-than| Gg ggg nGg
-⋚| less-than equal to or greater-than| LessEqualGreater leg lesg lesseqgtr
-⋛| greater-than equal to or less-than| GreaterEqualLess gel gesl gtreqless
+⋖| less-than with dot| lessdot, ltdot
+⋗| greater-than with dot| gtdot, gtrdot
+⋘| very much less-than| Ll, nLl
+⋙| very much greater-than| Gg, ggg, nGg
+⋚| less-than equal to or greater-than| LessEqualGreater, leg, lesg, lesseqgtr
+⋛| greater-than equal to or less-than| GreaterEqualLess, gel, gesl, gtreqless
 ⋜| equal to or less-than
 ⋝| equal to or greater-than
-⋞| equal to or precedes| cuepr curlyeqprec
-⋟| equal to or succeeds| cuesc curlyeqsucc
-⋠| does not precede or equal| NotPrecedesSlantEqual nprcue
-⋡| does not succeed or equal| NotSucceedsSlantEqual nsccue
-⋢| not square image of or equal to| NotSquareSubsetEqual nsqsube
-⋣| not square original of or equal to| NotSquareSupersetEqual nsqsupe
+⋞| equal to or precedes| cuepr, curlyeqprec
+⋟| equal to or succeeds| cuesc, curlyeqsucc
+⋠| does not precede or equal| NotPrecedesSlantEqual, nprcue
+⋡| does not succeed or equal| NotSucceedsSlantEqual, nsccue
+⋢| not square image of or equal to| NotSquareSubsetEqual, nsqsube
+⋣| not square original of or equal to| NotSquareSupersetEqual, nsqsupe
 ⋤| square image of or not equal to
 ⋥| square original of or not equal to
 ⋦| less-than but not equivalent to| lnsim
 ⋧| greater-than but not equivalent to| gnsim
-⋨| precedes but not equivalent to| precnsim prnsim
-⋩| succeeds but not equivalent to| scnsim succnsim
-⋪| not normal subgroup of| NotLeftTriangle nltri ntriangleleft
-⋫| does not contain as normal subgroup| NotRightTriangle nrtri ntriangleright
-⋬| not normal subgroup of or equal to| NotLeftTriangleEqual nltrie ntrianglelefteq
-⋭| does not contain as normal subgroup or equal| NotRightTriangleEqual nrtrie ntrianglerighteq
+⋨| precedes but not equivalent to| precnsim, prnsim
+⋩| succeeds but not equivalent to| scnsim, succnsim
+⋪| not normal subgroup of| NotLeftTriangle, nltri, ntriangleleft
+⋫| does not contain as normal subgroup| NotRightTriangle, nrtri, ntriangleright
+⋬| not normal subgroup of or equal to| NotLeftTriangleEqual, nltrie, ntrianglelefteq
+⋭| does not contain as normal subgroup or equal| NotRightTriangleEqual, nrtrie, ntrianglerighteq
 ⋮| vertical ellipsis| vellip
 ⋯| midline horizontal ellipsis| ctdot
 ⋰| up right diagonal ellipsis| utdot
@@ -6925,11 +6925,11 @@ z| latin small letter z
 ⋲| element of with long horizontal stroke| disin
 ⋳| element of with vertical bar at end of horizontal stroke| isinsv
 ⋴| small element of with vertical bar at end of horizontal stroke| isins
-⋵| element of with dot above| isindot notindot
+⋵| element of with dot above| isindot, notindot
 ⋶| element of with overbar| notinvc
 ⋷| small element of with overbar| notinvb
 ⋸| element of with underbar
-⋹| element of with two horizontal strokes| isinE notinE
+⋹| element of with two horizontal strokes| isinE, notinE
 ⋺| contains with long horizontal stroke| nisd
 ⋻| contains with vertical bar at end of horizontal stroke| xnis
 ⋼| small contains with vertical bar at end of horizontal stroke| nis
@@ -6941,13 +6941,13 @@ z| latin small letter z
 ⌂| house
 ⌃| up arrowhead
 ⌄| down arrowhead
-⌅| projective| barwed barwedge
-⌆| perspective| Barwed doublebarwedge
+⌅| projective| barwed, barwedge
+⌆| perspective| Barwed, doublebarwedge
 ⌇| wavy line
-⌈| left ceiling| LeftCeiling lceil
-⌉| right ceiling| RightCeiling rceil
-⌊| left floor| LeftFloor lfloor
-⌋| right floor| RightFloor rfloor
+⌈| left ceiling| LeftCeiling, lceil
+⌉| right ceiling| RightCeiling, rceil
+⌊| left floor| LeftFloor, lfloor
+⌋| right floor| RightFloor, rfloor
 ⌌| bottom right crop| drcrop
 ⌍| bottom left crop| dlcrop
 ⌎| top right crop| urcrop
@@ -6964,14 +6964,14 @@ z| latin small letter z
 ⌙| turned not sign
 ⌚| watch # emoji
 ⌛| hourglass # emoji
-⌜| top left corner| ulcorn ulcorner
-⌝| top right corner| urcorn urcorner
-⌞| bottom left corner| dlcorn llcorner
-⌟| bottom right corner| drcorn lrcorner
+⌜| top left corner| ulcorn, ulcorner
+⌝| top right corner| urcorn, urcorner
+⌞| bottom left corner| dlcorn, llcorner
+⌟| bottom right corner| drcorn, lrcorner
 ⌠| top half integral
 ⌡| bottom half integral
-⌢| frown| frown sfrown
-⌣| smile| smile ssmile
+⌢| frown| frown, sfrown
+⌣| smile| smile, ssmile
 ⌤| up arrowhead between two horizontal bars
 ⌥| option key
 ⌦| erase to the right
@@ -7112,12 +7112,12 @@ z| latin small letter z
 ⎭| right curly bracket lower hook
 ⎮| integral extension
 ⎯| horizontal line extension
-⎰| upper left or lower right curly bracket section| lmoust lmoustache
-⎱| upper right or lower left curly bracket section| rmoust rmoustache
+⎰| upper left or lower right curly bracket section| lmoust, lmoustache
+⎱| upper right or lower left curly bracket section| rmoust, rmoustache
 ⎲| summation top
 ⎳| summation bottom
-⎴| top square bracket| OverBracket tbrk
-⎵| bottom square bracket| UnderBracket bbrk
+⎴| top square bracket| OverBracket, tbrk
+⎵| bottom square bracket| UnderBracket, bbrk
 ⎶| bottom square bracket over top square bracket| bbrktbrk
 ⎷| radical symbol bottom
 ⎸| left vertical box line
@@ -7349,7 +7349,7 @@ z| latin small letter z
 Ⓟ| circled latin capital letter p
 Ⓠ| circled latin capital letter q
 Ⓡ| circled latin capital letter r
-Ⓢ| circled latin capital letter s| circledS oS
+Ⓢ| circled latin capital letter s| circledS, oS
 Ⓣ| circled latin capital letter t
 Ⓤ| circled latin capital letter u
 Ⓥ| circled latin capital letter v
@@ -7405,7 +7405,7 @@ z| latin small letter z
 ⓽| double circled digit nine
 ⓾| double circled number ten
 ⓿| negative circled digit zero
-─| box drawings light horizontal| HorizontalLine boxh
+─| box drawings light horizontal| HorizontalLine, boxh
 ━| box drawings heavy horizontal
 │| box drawings light vertical| boxv
 ┃| box drawings heavy vertical
@@ -7566,7 +7566,7 @@ z| latin small letter z
 ▞| quadrant upper right and lower left
 ▟| quadrant upper right and lower left and lower right
 ■| black square
-□| white square| Square squ square
+□| white square| Square, squ, square
 ▢| white square with rounded corners
 ▣| white square containing black small square
 ▤| square with horizontal fill
@@ -7584,30 +7584,30 @@ z| latin small letter z
 ▰| black parallelogram
 ▱| white parallelogram| fltns
 ▲| black up-pointing triangle
-△| white up-pointing triangle| bigtriangleup xutri
-▴| black up-pointing small triangle| blacktriangle utrif
-▵| white up-pointing small triangle| triangle utri
+△| white up-pointing triangle| bigtriangleup, xutri
+▴| black up-pointing small triangle| blacktriangle, utrif
+▵| white up-pointing small triangle| triangle, utri
 ▶️| play button| black right-pointing triangle # emoji
 ▷| white right-pointing triangle
-▸| black right-pointing small triangle| blacktriangleright rtrif
-▹| white right-pointing small triangle| rtri triangleright
+▸| black right-pointing small triangle| blacktriangleright, rtrif
+▹| white right-pointing small triangle| rtri, triangleright
 ►| black right-pointing pointer
 ▻| white right-pointing pointer
 ▼| black down-pointing triangle
-▽| white down-pointing triangle| bigtriangledown xdtri
-▾| black down-pointing small triangle| blacktriangledown dtrif
-▿| white down-pointing small triangle| dtri triangledown
+▽| white down-pointing triangle| bigtriangledown, xdtri
+▾| black down-pointing small triangle| blacktriangledown, dtrif
+▿| white down-pointing small triangle| dtri, triangledown
 ◀️| reverse button| black left-pointing triangle # emoji
 ◁| white left-pointing triangle
-◂| black left-pointing small triangle| blacktriangleleft ltrif
-◃| white left-pointing small triangle| ltri triangleleft
+◂| black left-pointing small triangle| blacktriangleleft, ltrif
+◃| white left-pointing small triangle| ltri, triangleleft
 ◄| black left-pointing pointer
 ◅| white left-pointing pointer
 ◆| black diamond
 ◇| white diamond
 ◈| white diamond containing black small diamond
 ◉| fisheye
-◊| lozenge| loz lozenge
+◊| lozenge| loz, lozenge
 ○| white circle| cir
 ◌| dotted circle
 ◍| circle with vertical fill
@@ -7644,7 +7644,7 @@ z| latin small letter z
 ◬| white up-pointing triangle with dot| tridot
 ◭| up-pointing triangle with left half black
 ◮| up-pointing triangle with right half black
-◯| large circle| bigcirc xcirc
+◯| large circle| bigcirc, xcirc
 ◰| white square with upper left quadrant
 ◱| white square with lower left quadrant
 ◲| white square with lower right quadrant
@@ -7666,7 +7666,7 @@ z| latin small letter z
 ☂️| umbrella # emoji
 ☃️| snowman # emoji
 ☄️| comet # emoji
-★| black star| bigstar starf
+★| black star| bigstar, starf
 ☆| white star| star
 ☇| lightning
 ☈| thunderstorm
@@ -7776,7 +7776,7 @@ z| latin small letter z
 ♫| beamed eighth notes
 ♬| beamed sixteenth notes
 ♭| music flat sign| flat
-♮| music natural sign| natur natural
+♮| music natural sign| natur, natural
 ♯| music sharp sign| sharp
 ♰| west syriac cross
 ♱| east syriac cross
@@ -7979,7 +7979,7 @@ z| latin small letter z
 ✐| upper right pencil
 ✑| white nib
 ✒️| black nib # emoji
-✓| check mark| check checkmark
+✓| check mark| check, checkmark
 ✔️| check mark| heavy check mark # emoji
 ✕| multiplication x
 ✖️| multiply| heavy multiplication x # emoji
@@ -7992,7 +7992,7 @@ z| latin small letter z
 ✝️| latin cross # emoji
 ✞| shadowed white latin cross
 ✟| outlined latin cross
-✠| maltese cross| malt maltese
+✠| maltese cross| malt, maltese
 ✡️| star of david # emoji
 ✢| four teardrop-spoked asterisk
 ✣| four balloon-spoked asterisk
@@ -8192,10 +8192,10 @@ z| latin small letter z
 ⟣| white concave-sided diamond with rightwards tick
 ⟤| white square with leftwards tick
 ⟥| white square with rightwards tick
-⟦| mathematical left white square bracket| LeftDoubleBracket lobrk
-⟧| mathematical right white square bracket| RightDoubleBracket robrk
-⟨| mathematical left angle bracket| LeftAngleBracket lang langle
-⟩| mathematical right angle bracket| RightAngleBracket rang rangle
+⟦| mathematical left white square bracket| LeftDoubleBracket, lobrk
+⟧| mathematical right white square bracket| RightDoubleBracket, robrk
+⟨| mathematical left angle bracket| LeftAngleBracket, lang, langle
+⟩| mathematical right angle bracket| RightAngleBracket, rang, rangle
 ⟪| mathematical left double angle bracket| Lang
 ⟫| mathematical right double angle bracket| Rang
 ⟬| mathematical left white tortoise shell bracket| loang
@@ -8207,14 +8207,14 @@ z| latin small letter z
 ⟲| anticlockwise gapped circle arrow
 ⟳| clockwise gapped circle arrow
 ⟴| right arrow with circled plus
-⟵| long leftwards arrow| LongLeftArrow longleftarrow xlarr
-⟶| long rightwards arrow| LongRightArrow longrightarrow xrarr
-⟷| long left right arrow| LongLeftRightArrow longleftrightarrow xharr
-⟸| long leftwards double arrow| DoubleLongLeftArrow Longleftarrow xlArr
-⟹| long rightwards double arrow| DoubleLongRightArrow Longrightarrow xrArr
-⟺| long left right double arrow| DoubleLongLeftRightArrow Longleftrightarrow xhArr
+⟵| long leftwards arrow| LongLeftArrow, longleftarrow, xlarr
+⟶| long rightwards arrow| LongRightArrow, longrightarrow, xrarr
+⟷| long left right arrow| LongLeftRightArrow, longleftrightarrow, xharr
+⟸| long leftwards double arrow| DoubleLongLeftArrow, Longleftarrow, xlArr
+⟹| long rightwards double arrow| DoubleLongRightArrow, Longrightarrow, xrArr
+⟺| long left right double arrow| DoubleLongLeftRightArrow, Longleftrightarrow, xhArr
 ⟻| long leftwards arrow from bar
-⟼| long rightwards arrow from bar| longmapsto xmap
+⟼| long rightwards arrow from bar| longmapsto, xmap
 ⟽| long leftwards double arrow from bar
 ⟾| long rightwards double arrow from bar
 ⟿| long rightwards squiggle arrow| dzigrarr
@@ -8487,10 +8487,10 @@ z| latin small letter z
 ⤊| upwards triple arrow
 ⤋| downwards triple arrow
 ⤌| leftwards double dash arrow| lbarr
-⤍| rightwards double dash arrow| bkarow rbarr
+⤍| rightwards double dash arrow| bkarow, rbarr
 ⤎| leftwards triple dash arrow| lBarr
-⤏| rightwards triple dash arrow| dbkarow rBarr
-⤐| rightwards two-headed triple dash arrow| RBarr drbkarow
+⤏| rightwards triple dash arrow| dbkarow, rBarr
+⤐| rightwards two-headed triple dash arrow| RBarr, drbkarow
 ⤑| rightwards arrow with dotted stem| DDotrahd
 ⤒| upwards arrow to bar| UpArrowBar
 ⤓| downwards arrow to bar| DownArrowBar
@@ -8511,11 +8511,11 @@ z| latin small letter z
 ⤢| north east and south west arrow
 ⤣| north west arrow with hook| nwarhk
 ⤤| north east arrow with hook| nearhk
-⤥| south east arrow with hook| hksearow searhk
-⤦| south west arrow with hook| hkswarow swarhk
+⤥| south east arrow with hook| hksearow, searhk
+⤦| south west arrow with hook| hkswarow, swarhk
 ⤧| north west arrow and north east arrow| nwnear
-⤨| north east arrow and south east arrow| nesear toea
-⤩| south east arrow and south west arrow| seswar tosa
+⤨| north east arrow and south east arrow| nesear, toea
+⤩| south east arrow and south west arrow| seswar, tosa
 ⤪| south west arrow and north west arrow| swnwar
 ⤫| rising diagonal crossing falling diagonal
 ⤬| falling diagonal crossing rising diagonal
@@ -8525,7 +8525,7 @@ z| latin small letter z
 ⤰| rising diagonal crossing south east arrow
 ⤱| north east arrow crossing north west arrow
 ⤲| north west arrow crossing north east arrow
-⤳| wave arrow pointing directly right| nrarrc rarrc
+⤳| wave arrow pointing directly right| nrarrc, rarrc
 ⤴️| right arrow curving up| arrow pointing rightwards then curving upwards # emoji
 ⤵️| right arrow curving down| arrow pointing rightwards then curving downwards # emoji
 ⤶| arrow pointing downwards then curving leftwards| ldca
@@ -8584,8 +8584,8 @@ z| latin small letter z
 ⥫| leftwards harpoon with barb down below long dash| llhard
 ⥬| rightwards harpoon with barb up above long dash| rharul
 ⥭| rightwards harpoon with barb down below long dash| lrhard
-⥮| upwards harpoon with barb left beside downwards harpoon with barb right| UpEquilibrium udhar
-⥯| downwards harpoon with barb left beside upwards harpoon with barb right| ReverseUpEquilibrium duhar
+⥮| upwards harpoon with barb left beside downwards harpoon with barb right| UpEquilibrium, udhar
+⥯| downwards harpoon with barb left beside upwards harpoon with barb right| ReverseUpEquilibrium, duhar
 ⥰| right double arrow with rounded head| RoundImplies
 ⥱| equals sign above rightwards arrow| erarr
 ⥲| tilde operator above rightwards arrow| simrarr
@@ -8681,8 +8681,8 @@ z| latin small letter z
 ⧌| s in triangle
 ⧍| triangle with serifs at bottom| trisb
 ⧎| right triangle above left triangle| rtriltri
-⧏| left triangle beside vertical bar| LeftTriangleBar NotLeftTriangleBar
-⧐| vertical bar beside right triangle| NotRightTriangleBar RightTriangleBar
+⧏| left triangle beside vertical bar| LeftTriangleBar, NotLeftTriangleBar
+⧐| vertical bar beside right triangle| NotRightTriangleBar, RightTriangleBar
 ⧑| bowtie with left half black
 ⧒| bowtie with right half black
 ⧓| black bowtie
@@ -8709,7 +8709,7 @@ z| latin small letter z
 ⧨| down-pointing triangle with left half black
 ⧩| down-pointing triangle with right half black
 ⧪| black diamond with down arrow
-⧫| black lozenge| blacklozenge lozf
+⧫| black lozenge| blacklozenge, lozf
 ⧬| white circle with down arrow
 ⧭| black circle with down arrow
 ⧮| error-barred white square
@@ -8730,19 +8730,19 @@ z| latin small letter z
 ⧽| right-pointing curved angle bracket
 ⧾| tiny
 ⧿| miny
-⨀| n-ary circled dot operator| bigodot xodot
-⨁| n-ary circled plus operator| bigoplus xoplus
-⨂| n-ary circled times operator| bigotimes xotime
+⨀| n-ary circled dot operator| bigodot, xodot
+⨁| n-ary circled plus operator| bigoplus, xoplus
+⨂| n-ary circled times operator| bigotimes, xotime
 ⨃| n-ary union operator with dot
-⨄| n-ary union operator with plus| biguplus xuplus
+⨄| n-ary union operator with plus| biguplus, xuplus
 ⨅| n-ary square intersection operator
-⨆| n-ary square union operator| bigsqcup xsqcup
+⨆| n-ary square union operator| bigsqcup, xsqcup
 ⨇| two logical and operator
 ⨈| two logical or operator
 ⨉| n-ary times operator
 ⨊| modulo two sum
 ⨋| summation with integral
-⨌| quadruple integral operator| iiiint qint
+⨌| quadruple integral operator| iiiint, qint
 ⨍| finite part integral| fpartint
 ⨎| integral with double stroke
 ⨏| integral average with slash
@@ -8790,7 +8790,7 @@ z| latin small letter z
 ⨹| plus sign in triangle| triplus
 ⨺| minus sign in triangle| triminus
 ⨻| multiplication sign in triangle| tritime
-⨼| interior product| intprod iprod
+⨼| interior product| intprod, iprod
 ⨽| righthand interior product
 ⨾| z notation relational composition
 ⨿| amalgamation or coproduct| amalg
@@ -8839,38 +8839,38 @@ z| latin small letter z
 ⩪| tilde operator with dot above| simdot
 ⩫| tilde operator with rising dots
 ⩬| similar minus similar
-⩭| congruent with dot above| congdot ncongdot
+⩭| congruent with dot above| congdot, ncongdot
 ⩮| equals with asterisk| easter
 ⩯| almost equal to with circumflex accent| apacir
-⩰| approximately equal or equal to| apE napE
+⩰| approximately equal or equal to| apE, napE
 ⩱| equals sign above plus sign| eplus
 ⩲| plus sign above equals sign| pluse
 ⩳| equals sign above tilde operator| Esim
 ⩴| double colon equal| Colone
 ⩵| two consecutive equals signs| Equal
 ⩶| three consecutive equals signs
-⩷| equals sign with two dots above and two dots below| ddotseq eDDot
+⩷| equals sign with two dots above and two dots below| ddotseq, eDDot
 ⩸| equivalent with four dots above| equivDD
 ⩹| less-than with circle inside| ltcir
 ⩺| greater-than with circle inside| gtcir
 ⩻| less-than with question mark above| ltquest
 ⩼| greater-than with question mark above| gtquest
-⩽| less-than or slanted equal to| LessSlantEqual NotLessSlantEqual leqslant les nleqslant nles
-⩾| greater-than or slanted equal to| GreaterSlantEqual NotGreaterSlantEqual geqslant ges ngeqslant nges
+⩽| less-than or slanted equal to| LessSlantEqual, NotLessSlantEqual, leqslant, les, nleqslant, nles
+⩾| greater-than or slanted equal to| GreaterSlantEqual, NotGreaterSlantEqual, geqslant, ges, ngeqslant, nges
 ⩿| less-than or slanted equal to with dot inside| lesdot
 ⪀| greater-than or slanted equal to with dot inside| gesdot
 ⪁| less-than or slanted equal to with dot above| lesdoto
 ⪂| greater-than or slanted equal to with dot above| gesdoto
 ⪃| less-than or slanted equal to with dot above right| lesdotor
 ⪄| greater-than or slanted equal to with dot above left| gesdotol
-⪅| less-than or approximate| lap lessapprox
-⪆| greater-than or approximate| gap gtrapprox
-⪇| less-than and single-line not equal to| lne lneq
-⪈| greater-than and single-line not equal to| gne gneq
-⪉| less-than and not approximate| lnap lnapprox
-⪊| greater-than and not approximate| gnap gnapprox
-⪋| less-than above double-line equal above greater-than| lEg lesseqqgtr
-⪌| greater-than above double-line equal above less-than| gEl gtreqqless
+⪅| less-than or approximate| lap, lessapprox
+⪆| greater-than or approximate| gap, gtrapprox
+⪇| less-than and single-line not equal to| lne, lneq
+⪈| greater-than and single-line not equal to| gne, gneq
+⪉| less-than and not approximate| lnap, lnapprox
+⪊| greater-than and not approximate| gnap, gnapprox
+⪋| less-than above double-line equal above greater-than| lEg, lesseqqgtr
+⪌| greater-than above double-line equal above less-than| gEl, gtreqqless
 ⪍| less-than above similar or equal| lsime
 ⪎| greater-than above similar or equal| gsime
 ⪏| less-than above similar above greater-than| lsimg
@@ -8879,8 +8879,8 @@ z| latin small letter z
 ⪒| greater-than above less-than above double-line equal| glE
 ⪓| less-than above slanted equal above greater-than above slanted equal| lesges
 ⪔| greater-than above slanted equal above less-than above slanted equal| gesles
-⪕| slanted equal to or less-than| els eqslantless
-⪖| slanted equal to or greater-than| egs eqslantgtr
+⪕| slanted equal to or less-than| els, eqslantless
+⪖| slanted equal to or greater-than| egs, eqslantgtr
 ⪗| slanted equal to or less-than with dot inside| elsdot
 ⪘| slanted equal to or greater-than with dot inside| egsdot
 ⪙| double-line equal to or less-than| el
@@ -8891,8 +8891,8 @@ z| latin small letter z
 ⪞| similar or greater-than| simg
 ⪟| similar above less-than above equals sign| simlE
 ⪠| similar above greater-than above equals sign| simgE
-⪡| double nested less-than| LessLess NotNestedLessLess
-⪢| double nested greater-than| GreaterGreater NotNestedGreaterGreater
+⪡| double nested less-than| LessLess, NotNestedLessLess
+⪢| double nested greater-than| GreaterGreater, NotNestedGreaterGreater
 ⪣| double nested less-than with underbar
 ⪤| greater-than overlapping less-than| glj
 ⪥| greater-than beside less-than| gla
@@ -8902,21 +8902,21 @@ z| latin small letter z
 ⪩| greater-than closed by curve above slanted equal| gescc
 ⪪| smaller than| smt
 ⪫| larger than| lat
-⪬| smaller than or equal to| smte smtes
-⪭| larger than or equal to| late lates
+⪬| smaller than or equal to| smte, smtes
+⪭| larger than or equal to| late, lates
 ⪮| equals sign with bumpy above| bumpE
-⪯| precedes above single-line equals sign| NotPrecedesEqual PrecedesEqual npre npreceq pre preceq
-⪰| succeeds above single-line equals sign| NotSucceedsEqual SucceedsEqual nsce nsucceq sce succeq
+⪯| precedes above single-line equals sign| NotPrecedesEqual, PrecedesEqual, npre, npreceq, pre, preceq
+⪰| succeeds above single-line equals sign| NotSucceedsEqual, SucceedsEqual, nsce, nsucceq, sce, succeq
 ⪱| precedes above single-line not equal to
 ⪲| succeeds above single-line not equal to
 ⪳| precedes above equals sign| prE
 ⪴| succeeds above equals sign| scE
-⪵| precedes above not equal to| precneqq prnE
-⪶| succeeds above not equal to| scnE succneqq
-⪷| precedes above almost equal to| prap precapprox
-⪸| succeeds above almost equal to| scap succapprox
-⪹| precedes above not almost equal to| precnapprox prnap
-⪺| succeeds above not almost equal to| scnap succnapprox
+⪵| precedes above not equal to| precneqq, prnE
+⪶| succeeds above not equal to| scnE, succneqq
+⪷| precedes above almost equal to| prap, precapprox
+⪸| succeeds above almost equal to| scap, succapprox
+⪹| precedes above not almost equal to| precnapprox, prnap
+⪺| succeeds above not almost equal to| scnap, succnapprox
 ⪻| double precedes| Pr
 ⪼| double succeeds| Sc
 ⪽| subset with dot| subdot
@@ -8927,14 +8927,14 @@ z| latin small letter z
 ⫂| superset with multiplication sign below| supmult
 ⫃| subset of or equal to with dot above| subedot
 ⫄| superset of or equal to with dot above| supedot
-⫅| subset of above equals sign| nsubE nsubseteqq subE subseteqq
-⫆| superset of above equals sign| nsupE nsupseteqq supE supseteqq
+⫅| subset of above equals sign| nsubE, nsubseteqq, subE, subseteqq
+⫆| superset of above equals sign| nsupE, nsupseteqq, supE, supseteqq
 ⫇| subset of above tilde operator| subsim
 ⫈| superset of above tilde operator| supsim
 ⫉| subset of above almost equal to
 ⫊| superset of above almost equal to
-⫋| subset of above not equal to| subnE subsetneqq varsubsetneqq vsubnE
-⫌| superset of above not equal to| supnE supsetneqq varsupsetneqq vsupnE
+⫋| subset of above not equal to| subnE, subsetneqq, varsubsetneqq, vsubnE
+⫌| superset of above not equal to| supnE, supsetneqq, varsupsetneqq, vsupnE
 ⫍| square left open box operator
 ⫎| square right open box operator
 ⫏| closed subset| csub
@@ -8958,7 +8958,7 @@ z| latin small letter z
 ⫡| perpendicular with s
 ⫢| vertical bar triple right turnstile
 ⫣| double vertical bar left turnstile
-⫤| vertical bar double left turnstile| Dashv DoubleLeftTee
+⫤| vertical bar double left turnstile| Dashv, DoubleLeftTee
 ⫥| double vertical bar double left turnstile
 ⫦| long dash from left member of double vertical| Vdashl
 ⫧| short down tack with overbar| Barv
@@ -8983,7 +8983,7 @@ z| latin small letter z
 ⫺| double-line slanted greater-than or equal to
 ⫻| triple solidus binary relation
 ⫼| large triple vertical bar operator
-⫽| double solidus operator| nparsl parsl
+⫽| double solidus operator| nparsl, parsl
 ⫾| white vertical bar
 ⫿| n-ary white vertical bar
 ⬀| north east white arrow

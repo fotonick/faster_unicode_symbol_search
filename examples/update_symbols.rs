@@ -186,7 +186,7 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
         let mut line = format!("{}| {}", symbol, entry.name);
 
         if !entry.aliases.is_empty() {
-            let aliases_str = entry.aliases.join(" ");
+            let aliases_str = entry.aliases.join(", ");
             line.push_str(&format!("| {}", aliases_str));
         }
 

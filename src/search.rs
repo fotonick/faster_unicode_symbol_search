@@ -82,10 +82,8 @@ fn bonus(symbol: &Symbol, query: &str, words: &[&str]) -> u32 {
     let mut bonus = 0;
 
     let joined = words.concat(); // because aliases are like "RightArrow"
-    let mut aliases = symbol.aliases().split_whitespace();
-    if symbol.name().eq_ignore_ascii_case(query)
-        || aliases.any(|alias| alias.eq_ignore_ascii_case(&joined))
-    {
+    let is_query = |s: &str| s.eq_ignore_ascii_case(query) || s.eq_ignore_ascii_case(&joined);
+    if is_query(symbol.name()) || symbol.aliases().any(is_query) {
         bonus += WHOLE_NAME_BONUS;
     }
 
