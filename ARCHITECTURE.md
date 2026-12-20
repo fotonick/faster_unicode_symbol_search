@@ -2,7 +2,7 @@
 
 Alfred runs `fuss` anew for every character typed, so a search should finish within one 120 Hz frame (8.3 ms), including starting the process. Within that budget, we value simplicity over speed.
 
-Timings here are for whole `fuss` processes on an M4 Pro Mac Mini in December 2026, unless noted. An empty Rust program takes 1.2 ms. Most queries take 1.5–2.5 ms, `rarr` takes 4 ms because its letters are so common, and the slowest one we found (`a e i`) takes 5–6 ms.
+Timings here are for whole `fuss` processes on an M4 Pro Mac Mini in December 2026, unless noted. Measure with e.g. `hyperfine -N --warmup 20 "target/release/fuss capital delta"`. An empty Rust program takes 1.2 ms. Most queries take 1.5–2.5 ms, `rarr` takes 4 ms because its letters are so common, and the slowest one we found (`a e i`) takes 5–6 ms.
 
 ## Data flow
 
