@@ -91,7 +91,7 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
                 SymbolEntry {
                     name: name.to_lowercase(),
                     aliases: Vec::new(),
-                    keywords: Vec::new(),
+                    is_emoji: false,
                 },
             );
         }
@@ -133,61 +133,27 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
         }
         let name = parts_iter.collect::<Vec<_>>().join(" ");
 
-        let mut entry = SymbolEntry {
-            name: name.to_lowercase(),
-            aliases: Vec::new(),
-            keywords: vec!["emoji".to_string()],
-        };
-
-        // Deduplication: Check if a non-variation-selector version exists
-        let bare_str = char_str.replace('\u{FE0F}', "");
-        if char_str != bare_str {
-            if let Some(old_entry) = unicode_db.remove(&bare_str) {
-                // If the old name is different, keep it as an alias
-                if old_entry.name != entry.name {
-                    entry.aliases.push(old_entry.name);
-                }
-                entry.aliases.extend(old_entry.aliases);
-                entry.keywords.extend(old_entry.keywords);
-            }
-        }
-
+        // Known from UnicodeData, so just mark it
         if let Some(existing) = unicode_db.get_mut(char_str) {
-            // Add emoji keyword to existing entry
-            if !existing.keywords.contains(&"emoji".to_string()) {
-                existing.keywords.push("emoji".to_string());
-            }
-            // If we merged data from bare_str, we might need to merge it into 'existing'
-            // but in practice, if char_str exists, we just update it.
-            // The merge logic above only applies if we are inserting a NEW entry for char_str
-            // OR if we want to merge bare data into the EXISTING char_str entry.
-            // Let's refine: The 'entry' constructed above holds the merged data.
-            // If 'existing' exists, we should probably merge 'entry' into 'existing' too?
-            // However, the standard flow is: unique fully-qualified emojis.
-            // So char_str shouldn't exist multiple times in emoji-test.txt loop.
-            // But if it did exist (e.g. from UnicodeData, unlikely for seq), we update.
-
-            // To be safe and consistent with the "merge" logic:
-            if char_str != bare_str {
-                // We already removed bare_str and put its data into 'entry'.
-                // Now we need to put 'entry' data into 'existing'.
-                if entry.name != existing.name && !existing.aliases.contains(&entry.name) {
-                    existing.aliases.push(entry.name);
-                }
-                for alias in entry.aliases {
-                    if !existing.aliases.contains(&alias) {
-                        existing.aliases.push(alias);
-                    }
-                }
-                for keyword in entry.keywords {
-                    if !existing.keywords.contains(&keyword) {
-                        existing.keywords.push(keyword);
-                    }
-                }
-            }
-        } else {
-            unicode_db.insert(char_str.to_string(), entry);
+            existing.is_emoji = true;
+            continue;
         }
+
+        let name = name.to_lowercase();
+        // If UnicodeData has it without variation selector, replace that, but keep its name
+        let bare_str = char_str.replace('\u{FE0F}', "");
+        let aliases = match unicode_db.remove(&bare_str) {
+            Some(bare) if bare.name != name => vec![bare.name],
+            _ => Vec::new(),
+        };
+        unicode_db.insert(
+            char_str.to_string(),
+            SymbolEntry {
+                name,
+                aliases,
+                is_emoji: true,
+            },
+        );
     }
 
     // 3. Load HTML Entities as aliases
@@ -224,9 +190,8 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
             line.push_str(&format!("| {}", aliases_str));
         }
 
-        if !entry.keywords.is_empty() {
-            let keywords_str = entry.keywords.join(" ");
-            line.push_str(&format!(" # {}", keywords_str));
+        if entry.is_emoji {
+            line.push_str(" # emoji");
         }
 
         writeln!(file, "{}", line)?;
@@ -240,9 +205,8 @@ fn run() -> Result<(), Box<dyn std::error::Error>> {
     Ok(())
 }
 
-#[derive(Clone, Debug, Default)]
 struct SymbolEntry {
     name: String,
     aliases: Vec<String>,
-    keywords: Vec<String>,
+    is_emoji: bool,
 }
