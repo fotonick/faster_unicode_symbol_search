@@ -3,7 +3,7 @@ Fuss
 
 Fuss is the Faster Unicode Symbol Search workflow for Alfred. It allows for the rapid search and insertion of Unicode into your frontmost app window. Useful for finding the right emoji or the right symbol in specialized applications like science or engineering.
 
-Fuss is a reimplementation of the highly useful [Unicode Symbols Search](https://github.com/bevesce/unicode-symbols-search), but much faster. I was a heavy USS user, but it would take hundreds of milliseconds to perform a search, which is visible when Alfred runs a new search for every character you type. Fuss achieves a steady 16 ms on my Mac Mini, which humans generally perceive as instantaneous.
+Fuss is a reimplementation of the highly useful [Unicode Symbols Search](https://github.com/bevesce/unicode-symbols-search), but much faster. I was a heavy USS user, but it would take hundreds of milliseconds to perform a search, which is visible when Alfred runs a new search for every character you type. Most searches take around 2 ms on my Mac Mini, which humans perceive as instantaneous.
 
 For example, let us write that the thickness of paper is generally 70–100 µm.
 
